@@ -526,43 +526,43 @@ The SOLID Principles
 
 ***
 
-**_Section 1: The Basics of LWC's_***
-3. What are LWC’s?
-8. When to use LWC vs Aura
-9. The difference between front and backend code
-10. What is the DOM?
-11. What is the Light DOM, Shadow DOM, and Synthetic Shadow DOM?
-12. What is Lightning Locker Service and Lightning Web Security?
-13. What is HTML?
-14. The Basics of HTML for LWC’s
-15. What is CSS?
-16. The Basics of CSS for LWC’s
-17. What is JavaScript?
-18. The Basics of JS for LWC’s (variables, properties, methods, classes, imports, async, etc)
-19. What is XML?
-20. The Basics of XML for LWC’s
-21. Prepping your dev org to develop LWC’s
-22. How to Create an LWC
+**_Section 1: The Basics of LWC's_***   
+1) What are LWC’s?    
+2) When to use LWC vs Aura    
+3) The difference between front and backend code   
+4) What is the DOM?   
+5) What is the Light DOM, Shadow DOM, and Synthetic Shadow DOM?   
+6) What is Lightning Locker Service and Lightning Web Security?   
+7) What is HTML?   
+8) The Basics of HTML for LWC’s   
+9) What is CSS?   
+10) The Basics of CSS for LWC’s   
+11) What is JavaScript?   
+12) The Basics of JS for LWC’s (variables, properties, methods, classes, imports, async, etc)   
+13) What is XML?   
+14) The Basics of XML for LWC’s   
+15) Prepping your dev org to develop LWC’s   
+16) How to Create an LWC   
 
-**_Section 2: Lifestyle Hooks_**
-23. LWC Lifecycle Hooks
-24. The @api Decorator
-25. The @wire Decorator
-26. The @track Decorator
+**_Section 2: Lifestyle Hooks_**   
+1) LWC Lifecycle Hooks   
+2) The @api Decorator   
+3) The @wire Decorator   
+4) The @track Decorator   
 
-**_Section 3: Data Binding, Templates, and Composition_**
-27. LWC Data Binding
-28. Getters and Setters
-29. LWC Templates
-30. LWC Dynamic Template Rendering (lwc:if, etc)
-31. LWC Template for:each 
-32. LWC Composition
+**_Section 3: Data Binding, Templates, and Composition_**   
+1) LWC Data Binding   
+2) Getters and Setters   
+3) LWC Templates   
+4) LWC Dynamic Template Rendering (lwc:if, etc)   
+5) LWC Template for:each    
+6) LWC Composition   
 
-**_Section 4: Events_**
-33. Events in JavaScript
-34. Communicating from child to parent
-35. Communicating from parent to child
-36) Communicating across components via the Lightning Message Service
+**_Section 4: Events_**   
+1) Events in JavaScript   
+2) Communicating from child to parent   
+3) Communicating from parent to child   
+4) Communicating across components via the Lightning Message Service   
 
 36. The LWC Spread property
 37. JS Bubbling in LWC’s
