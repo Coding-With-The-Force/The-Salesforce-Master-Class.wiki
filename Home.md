@@ -101,6 +101,73 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy! Belo
 9) How to activate and assign a lightning record page
 10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms
 
+_**Section 6: Profiles and Permission Sets**_
+1) What is a profile
+2) How to create and assign a profile
+3) What is a permission set
+4) How to create and assign a perm set
+5) What is a perm set group
+6) How to create and assign a perm set group
+7) Object and Field Permissions
+8) System and Application Permissions
+9) Apex Class Access
+10) Custom Permissions
+11) When to use profiles and perm set groups
+
+_**Section 7: Record Access**_
+1) What is record access
+2) The record access pyramid
+3) What is the OWD and how to use it
+4) What is implicit sharing
+5) What are roles?
+6) How to create and assign roles.
+7) What are public groups?
+8) How to create and assign users to public groups
+9) What are queues?
+10) How to create and assign users to queues
+11) Difference between queues and groups
+12) What are sharing rules
+13) How to create sharing rules
+14) What are sharing settings
+15) How to create sharing settings
+16) What are Sharing Groups?
+17) How to create sharing groups
+18) The many other ways to grant users record access
+19) How to view what users have access to a record and why
+
+_**Section 8: List views**_
+
+1) What are list views
+2) How to grant users access to create them
+3) How to create list views buttons
+4) List view limitations
+5) Why you might not want users to create list views
+6) Why you might see list views you didn’t create
+
+
+_**Section 9: Paths**_
+
+1) What are paths and when to use them?
+2) How to setup a path
+3) How to add a path to a page layout  
+
+_**Section 10: Reports and Dashboards**_
+
+1) What are reports?
+2) What are report folders?
+3) How to create a report
+4) How to create a custom report type
+5) How to share your report
+6) How to clone a report
+7) How to schedule a report
+8) How to export a report
+9) Reporting limitations
+10) What are dashboards
+11) How to make a dashboard folder
+12) How to create a dashboard
+13) How to put a dashboard on a page layout
+14) Dashboard limitations
+
 ***   
 
 **<p align="center">Topic 3: The Complete Guide To Apex<p>**
@@ -116,6 +183,12 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy! Belo
 ***   
 
 **<p align="center">Topic 4: The Complete Guide To Salesforce Architecture<p>**
+
+***
+
+***   
+
+**<p align="center">Topic 5: Preparing for the CTA Exam<p>**
 
 ***
 
