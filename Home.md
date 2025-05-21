@@ -103,10 +103,15 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy! Belo
 
 ***   
 
-**<p align="center">Topic 3: The Complete Guide To Salesforce Development<p>**
+**<p align="center">Topic 3: The Complete Guide To Apex<p>**
 
 ***
 
+***   
+
+**<p align="center">Topic 3: The Complete Guide To Lightning Web Components<p>**
+
+***
     
 ***   
 
