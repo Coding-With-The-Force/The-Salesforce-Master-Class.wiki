@@ -259,199 +259,116 @@ _**Section 10: Reports and Dashboards**_
 
 ***
 
-) Apex Basic Concepts
-
-What to Expect to do as a Salesforce Developer
-
-How to Setup a Free Salesforce Developer Org
-
-What is the Apex Programming Language
-
-What is an IDE?
-
-Installing and Setting up Visual Studio Code
-
-Installing and Setting up IntelliJ and Illuminated Cloud 2
-
-What is an Apex Class?
-
-What are Variables?
-
-What is a Primitive Data Type?
-
-What are Complex/Non-Primitive Data Types
-
-What is Variable Scope?
-
-What are Methods?
-
-What is a Constructor?
-
-How to Instantiate a Class
-
-What are Operators in Apex?
-
-What are Collections?
-
-What are Lists?
-What are Sets?
-
-What are Maps?
-
-The Static Keyword
-Static vs. Instance
-
-The Global Keyword
-
-The Public Keyword
-
-The Protected Keyword
-
-The Private Keyword
-B) Conditional Statements and Collection Iteration
-
-What are Conditional Statements (If/Else) In Apex?
-What are Switch Statements In Apex?
-
-When to use Switch Statements vs. Conditionals in Apex
-
-What is a for loop
-
-Creating a basic for loop
-
-Creating an enhanced for loop
-
-Important best practices for collection iteration
-
-C) Data In Salesforce
-
-What are Standard Objects?
-
-What are Custom Objects?
-
-How to create new records in Apex?
-
-Understanding how record/object instantiation works internally
-
-D) SOQL and SOSL
-
-What is SOQL?
-
-The SELECT Statement
-
-The WHERE Clause
-
-The ORDER BY Clause
-
-The LIMIT Clause
-
-The IN Clause
-
-Using SOQL in Apex
-
-Important SOQL Limits
-
-What is SOSL?
-
-The FIND Clause
-
-The RETURNING Clause
-
-The IN Clause
-
-Important SOSL Limits
-
-When to use SOQL vs SOSL
-
-Using the Dev Console for Ad Hoc Queries
-
-Using an IDE for Ad Hoc Queries
-
-What is Query indexing?
-
-Using the Dev Console Query Plan Tool
-
-E) Exceptions in Apex
-
-What is an Exception?
-
-The different types of Exceptions
-
-What are try catch blocks
-
-Using a try catch block to catch an exception
-
-Creating a custom Exception
-
-How to throw a custom exception
-
-F) Casting in Apex
-
-What is Casting?
-
-How to Cast in Apex
-
-G) Debugging Apex
-
-What is Debugging?
-
-How to view Debug Logs in the Dev Console
-
-How to view Debug Logs in your IDE
-
-How to easily traverse through code you don’t know
-
-How and when to use System.debug
-
-How and when to use code chunking
-
-How to use the Dev Console Log Panel to Id code bottlenecks
-
-I) The Basics of Programmatic Security
-
-The with, inherited and without sharing keywords
-
-How to enforce Object Level Security in Apex
-
-How to enforce Field Level Security in Apex
-
-Securing Queries against SOQL injection
-
-What is Apex Custom Sharing?
-
-When to use Apex Custom Sharing?
-
-Standard Object Apex Custom Sharing Drawbacks
-
-Apex Custom Sharing example
-
-J) Apex Triggers
-
-What is a Trigger and when to use one?
-
-Creating a Trigger
-
-What is a Trigger Handler?
-
-Creating a trigger handler
-
-What is bulkification?
-
-The importance of bulkification
-
-Bulkification Example
-
-Understanding how triggers actually work
-
-Best Practices for Triggers
-
-K) Trigger Example Project - Auto generating tasks for records
-
-Creating a Domain Class/Trigger Handler
-
-Creating the trigger
-
-Testing our trigger
+_**Section 1: Apex Basic Concepts**_
+
+1) What to Expect to do as a Salesforce Developer    
+2) How to Setup a Free Salesforce Developer Org    
+3) What is the Apex Programming Language    
+4) What is an IDE?     
+5) Installing and Setting up Visual Studio Code    
+6) Installing and Setting up IntelliJ and Illuminated Cloud 2    
+7) What is an Apex Class?
+8) What are Variables?
+9) What is a Primitive Data Type?
+10)What are Complex/Non-Primitive Data Types
+11) What is Variable Scope?
+12) What are Methods?
+13) What is a Constructor?
+14) How to Instantiate a Class
+15) What are Operators in Apex?
+16) What are Collections?
+17) What are Lists?
+18) What are Sets?
+19) What are Maps?
+20) The Static Keyword
+21) Static vs. Instance
+22) The Global Keyword
+23) The Public Keyword
+24) The Protected Keyword
+25) The Private Keyword
+
+**_Section 2: Conditional Statements and Collection Iteration_**
+
+1) What are Conditional Statements (If/Else) In Apex?
+2) What are Switch Statements In Apex?
+3) When to use Switch Statements vs. Conditionals in Apex
+4) What is a for loop
+5) Creating a basic for loop
+6) Creating an enhanced for loop
+7) Important best practices for collection iteration
+8) PROJECT: The Automatic Account Creator
+
+**_Section 3: SOQL and SOSL_**
+
+1) What is SOQL?
+2) The SELECT Statement
+3) The WHERE Clause
+4) The ORDER BY Clause
+5) The LIMIT Clause
+6) The IN Clause
+7) Using SOQL in Apex
+8) Important SOQL Limits
+9) What is SOSL?
+10) The FIND Clause
+11) The RETURNING Clause
+12) The IN Clause
+13) Important SOSL Limits
+14) When to use SOQL vs SOSL
+15) Using the Dev Console for Ad Hoc Queries
+16) Using an IDE for Ad Hoc Queries
+17) What is Query indexing?
+18) Using the Dev Console Query Plan Tool
+19) PROJECT: Querying the data base in an Apex Class
+
+**_Section 4: Exceptions in Apex_**
+
+1) What is an Exception?
+2) The different types of Exceptions
+3) What are try catch blocks
+4) Using a try catch block to catch an exception
+5) Creating a custom Exception
+6) How to throw a custom exception
+7) PROJECT: The Custom Exception Extravaganza
+
+**_Section 5: Casting in Apex_**
+
+1) What is Casting?
+2) How to Cast in Apex
+
+**_Section 6: Debugging Apex_**
+
+1) What is Debugging?
+2) How to view Debug Logs in the Dev Console
+3) How to view Debug Logs in your IDE
+4) How to easily traverse through code you don’t know
+5) How and when to use System.debug
+6) How and when to use code chunking
+7) How to use the Dev Console Log Panel to Id code bottlenecks
+8) Project: Your First Debugging Nightmare
+
+**_Section 7: The Basics of Programmatic Security_**
+
+1) The with, inherited and without sharing keywords
+2) How to enforce Object Level Security in Apex
+3) How to enforce Field Level Security in Apex
+4) Securing Queries against SOQL injection
+5) What is Apex Custom Sharing?
+6) When to use Apex Custom Sharing?
+7) Standard Object Apex Custom Sharing Drawbacks
+8) Apex Custom Sharing example
+
+**_Section 8: Apex Triggers_**
+
+1) What is a Trigger and when to use one?
+2) Creating a Trigger
+3) What is a Trigger Handler?
+4) Creating a trigger handler
+5) What is bulkification?
+6) The importance of bulkification
+7) Bulkification Example
+8) Understanding how triggers actually work
+9) Best Practices for Triggers
+10) Trigger Example Project - Auto generating tasks for records
 
 L) Apex Tests
 
@@ -609,7 +526,7 @@ The SOLID Principles
 
 ***
 
-1. What is Salesforce?
+**_Section 1: The Basics of LWC's_***
 3. What are LWC’s?
 8. When to use LWC vs Aura
 9. The difference between front and backend code
@@ -626,19 +543,27 @@ The SOLID Principles
 20. The Basics of XML for LWC’s
 21. Prepping your dev org to develop LWC’s
 22. How to Create an LWC
+
+**_Section 2: Lifestyle Hooks_**
 23. LWC Lifecycle Hooks
 24. The @api Decorator
 25. The @wire Decorator
 26. The @track Decorator
+
+**_Section 3: Data Binding, Templates, and Composition_**
 27. LWC Data Binding
 28. Getters and Setters
 29. LWC Templates
 30. LWC Dynamic Template Rendering (lwc:if, etc)
 31. LWC Template for:each 
 32. LWC Composition
+
+**_Section 4: Events_**
 33. Events in JavaScript
 34. Communicating from child to parent
 35. Communicating from parent to child
+36) Communicating across components via the Lightning Message Service
+
 36. The LWC Spread property
 37. JS Bubbling in LWC’s
 38. How to Place an LWC on a Page
