@@ -166,7 +166,92 @@ _**Section 10: Reports and Dashboards**_
 11) How to make a dashboard folder
 12) How to create a dashboard
 13) How to put a dashboard on a page layout
-14) Dashboard limitations
+14) Dashboard limitations  
+
+**_Accounts and Contacts_**  
+
+0) What Salesforce licenses can use the account and contact objects
+1) What are Accounts
+2) What is the account hierarchy
+3) What are Account Teams
+4) What are Contacts
+5) What are Account Contact relationships
+6) What are Contact roles
+7) What is the Account Relationship Object?
+
+**_Sales Cloud_**
+
+1) What is Sales Cloud?
+2) What license do you need to use Sales Cloud?
+3) What are the major OOTB Sales Cloud objects? (And which do you actually need a Sales Cloud license to use)
+4) What are Campaigns
+5) What are Campaign Members
+6) List emailing for Campaigns
+7) What are Leads
+8) Setting up lead conversion
+9) Setting up lead auto response rules
+10) Web-2-Lead (why not to use it)
+11) What are Products, Pricebooks, and price book entries?
+12) How to setup Products
+13) How to Setup Pricebooks
+14) How to setup Pricebook entries
+15) How to setup multiple pricebooks
+16) Multi-currency pricebooks
+17) Limitations of pricebooks, products, and pricebook entries
+18) What are Opportunities?
+19) What are Opportunity products?
+20) What are Opportunity Teams
+21) What are Opportunity Roles
+22) What is opportunity Forecasting
+23) How to setup opportunity forecasting 
+24) How to setup Opportunity splits
+25) What are Quotes
+26) What are Quote Products
+27) How to setup Opp Quote Syncing
+28) How to create quote pdfs
+29) What are Orders
+30) What are Order Products
+31) What are Contracts
+32) What is Enterprise Territory Management?
+33) How to setup ETM
+34) How to setup ETM rules
+
+**_Service Cloud_**
+
+1) What is Service Cloud?
+2) What licenses are needed for Service Cloud?
+3) What is the Case object?
+4) How to setup case auto response rules
+5) How to setup case assignment rules
+6) How to setup Email to Case
+7) How to setup Web to Case
+
+
+8) What is Omni-Channel?
+9) What is Salesforce Chat?
+10) What are Knowledge Articles
+
+**_Experience Cloud_**
+
+**_Emailing_**
+
+1) Deliverability settings in Salesforce
+2) How to create email templates
+3) When to use the different template types
+4) The many Salesforce emailing limits
+5) When to use another tool to send emails
+6) How to view email logs
+7) How to send emails from a record
+8) How to send list emails
+9) How to send mass emails
+10) How to send flow emails
+
+**_Flows_**
+
+**_SSO Login Setup_**
+
+**_AppExchange_**
+
 
 ***   
 
@@ -174,11 +259,429 @@ _**Section 10: Reports and Dashboards**_
 
 ***
 
+) Apex Basic Concepts
+
+What to Expect to do as a Salesforce Developer
+
+How to Setup a Free Salesforce Developer Org
+
+What is the Apex Programming Language
+
+What is an IDE?
+
+Installing and Setting up Visual Studio Code
+
+Installing and Setting up IntelliJ and Illuminated Cloud 2
+
+What is an Apex Class?
+
+What are Variables?
+
+What is a Primitive Data Type?
+
+What are Complex/Non-Primitive Data Types
+
+What is Variable Scope?
+
+What are Methods?
+
+What is a Constructor?
+
+How to Instantiate a Class
+
+What are Operators in Apex?
+
+What are Collections?
+
+What are Lists?
+What are Sets?
+
+What are Maps?
+
+The Static Keyword
+Static vs. Instance
+
+The Global Keyword
+
+The Public Keyword
+
+The Protected Keyword
+
+The Private Keyword
+B) Conditional Statements and Collection Iteration
+
+What are Conditional Statements (If/Else) In Apex?
+What are Switch Statements In Apex?
+
+When to use Switch Statements vs. Conditionals in Apex
+
+What is a for loop
+
+Creating a basic for loop
+
+Creating an enhanced for loop
+
+Important best practices for collection iteration
+
+C) Data In Salesforce
+
+What are Standard Objects?
+
+What are Custom Objects?
+
+How to create new records in Apex?
+
+Understanding how record/object instantiation works internally
+
+D) SOQL and SOSL
+
+What is SOQL?
+
+The SELECT Statement
+
+The WHERE Clause
+
+The ORDER BY Clause
+
+The LIMIT Clause
+
+The IN Clause
+
+Using SOQL in Apex
+
+Important SOQL Limits
+
+What is SOSL?
+
+The FIND Clause
+
+The RETURNING Clause
+
+The IN Clause
+
+Important SOSL Limits
+
+When to use SOQL vs SOSL
+
+Using the Dev Console for Ad Hoc Queries
+
+Using an IDE for Ad Hoc Queries
+
+What is Query indexing?
+
+Using the Dev Console Query Plan Tool
+
+E) Exceptions in Apex
+
+What is an Exception?
+
+The different types of Exceptions
+
+What are try catch blocks
+
+Using a try catch block to catch an exception
+
+Creating a custom Exception
+
+How to throw a custom exception
+
+F) Casting in Apex
+
+What is Casting?
+
+How to Cast in Apex
+
+G) Debugging Apex
+
+What is Debugging?
+
+How to view Debug Logs in the Dev Console
+
+How to view Debug Logs in your IDE
+
+How to easily traverse through code you don’t know
+
+How and when to use System.debug
+
+How and when to use code chunking
+
+How to use the Dev Console Log Panel to Id code bottlenecks
+
+I) The Basics of Programmatic Security
+
+The with, inherited and without sharing keywords
+
+How to enforce Object Level Security in Apex
+
+How to enforce Field Level Security in Apex
+
+Securing Queries against SOQL injection
+
+What is Apex Custom Sharing?
+
+When to use Apex Custom Sharing?
+
+Standard Object Apex Custom Sharing Drawbacks
+
+Apex Custom Sharing example
+
+J) Apex Triggers
+
+What is a Trigger and when to use one?
+
+Creating a Trigger
+
+What is a Trigger Handler?
+
+Creating a trigger handler
+
+What is bulkification?
+
+The importance of bulkification
+
+Bulkification Example
+
+Understanding how triggers actually work
+
+Best Practices for Triggers
+
+K) Trigger Example Project - Auto generating tasks for records
+
+Creating a Domain Class/Trigger Handler
+
+Creating the trigger
+
+Testing our trigger
+
+L) Apex Tests
+
+Why Test Classes are a Developers Best Friend
+
+The Salesforce Minimum Requirements for Test Classes and Why They aren’t enough
+
+Creating a Simple Apex Test Class
+
+The SeeAllData Decorator and Why you Should never use it
+
+When to use the TestSetup Method and its Limitations
+
+What Test.startTest and Test.stopTest are for
+
+What are assertions?
+
+Using Data Factories to Create Test Data
+
+Refactoring our Simple Test Class with our new Knowledge
+
+What is an Integration test?
+
+What is a Unit Test?
+
+When to use a Unit Test and an Integration Test
+
+M) Building a Mapping Application
+
+Creating Service Classes for our Mapping Application
+
+Creating a Controller for our Mapping Application
+
+How to Display and Run the Mapping Application in the Org
+
+Creating test classes for our mapping application
+
+N) The Basics of Integrations in Apex
+
+What is an Integration?
+
+What is REST?
+
+What is SOAP?
+
+REST vs SOAP
+
+How to use Postman to test Integrations
+
+What are Named Credentials?
+
+What is a Wrapper Class?
+
+Using JSON2Apex to Automatically Create Wrapper Classes
+
+REST Integration Example
+
+SOAP Integration Example
+
+Creating Test Classes for Integrations
+
+O) Example REST Integration Project - Connecting Salesforce to GitHub
+
+Setting up our named credential
+
+Testing our connection with postman
+
+Creating our JSON Wrapper Class
+
+Creating our integration service class
+
+Testing our Integration service class
+
+P) Example SOAP Integration Project
+
+Setting up the WSDLs
+
+Testing our connection with SOAP UI
+
+Creating our integration service class
+
+Testing our integration service class
+
+Q) The Basics of Async Apex
+
+What is Async Apex?
+
+What is a Batch Class?
+
+Batch Class Example
+
+What is a Scheduled Class?
+
+Scheduled Class Example
+
+What is Queueable Apex?
+
+Queueable Apex Example
+
+What is a future method?
+
+Future Method Example
+
+What are platform Events?
+
+Platform Events Example
+
+R) Async Apex Example Project - Scheduling a Batch Update
+
+Creating our service class to update our records
+
+Creating our batch class to operate on our records
+
+Creating our scheduled class
+
+Scheduling options for our scheduled class
+
+Testing our classes
+
+S) The Order of Operations in Salesforce
+
+Understanding How the Order Operations really works in Salesforce
+
+Order of Operations Examples
+
+T) The Most Common Salesforce Limits
+
+What are limits in Salesforce?
+
+SOQL Limits and how to avoid them
+
+DML Limits and how to avoid them
+
+CPU Timeout Limits and how to avoid them
+
+Integration Limits and how to avoid them
+
+U) The Basics Of Clean Code
+
+Why methods should be small
+
+Why methods should only do one thing
+
+Why naming this well is critical
+
+When and why you should leave comments
+
+Why separating concerns is important
+
+The SOLID Principles
+
 ***   
 
 **<p align="center">Topic 3: The Complete Guide To Lightning Web Components<p>**
 
 ***
+
+1. What is Salesforce?
+3. What are LWC’s?
+8. When to use LWC vs Aura
+9. The difference between front and backend code
+10. What is the DOM?
+11. What is the Light DOM, Shadow DOM, and Synthetic Shadow DOM?
+12. What is Lightning Locker Service and Lightning Web Security?
+13. What is HTML?
+14. The Basics of HTML for LWC’s
+15. What is CSS?
+16. The Basics of CSS for LWC’s
+17. What is JavaScript?
+18. The Basics of JS for LWC’s (variables, properties, methods, classes, imports, async, etc)
+19. What is XML?
+20. The Basics of XML for LWC’s
+21. Prepping your dev org to develop LWC’s
+22. How to Create an LWC
+23. LWC Lifecycle Hooks
+24. The @api Decorator
+25. The @wire Decorator
+26. The @track Decorator
+27. LWC Data Binding
+28. Getters and Setters
+29. LWC Templates
+30. LWC Dynamic Template Rendering (lwc:if, etc)
+31. LWC Template for:each 
+32. LWC Composition
+33. Events in JavaScript
+34. Communicating from child to parent
+35. Communicating from parent to child
+36. The LWC Spread property
+37. JS Bubbling in LWC’s
+38. How to Place an LWC on a Page
+39. Project: Creating an Image Slider with an LWC
+40. Slotting and The SlotChange Event
+41. Using the Render Method to change your HTML templates
+42. Reflecting Properties to Attributes
+43. Understanding Asynchronous Options in JS
+44. Using Third Party JS  & CSS Libraries
+45. How to import static resources and Labels
+46. How to call Apex Class Methods Imperatively from an LWC
+47. How to call Apex Class Methods via wire service from an LWC
+48. The Lightning Data Service
+49. The RefreshView API
+50. Project: Creating a map to display accounts
+51. Reusable JS Modules for LWC’s
+52. Reusable CSS for LWC’s
+53. Using the Lightning Message Service to communicate between components
+54. The Lightning Nav Service
+55. Lightning Record Edit Form and Lightning Record View forms
+56. Lightning Data Tables
+57. Creating Custom Functionality for Data Tables
+58. Project: Creating an LWC Quick Action to Clone a Record
+59. How to embed an LWC in an Aura Comp and Communicate between them
+60. How to embed an LWC in a VF Page and communicate between them
+61. Integrations in JS
+62. Exposing LWC Properties to Admins via XML
+63. Creating an LWC for Flows
+64. Leveraging the cache to improve LWC speed
+65. Creating Mobile Ready Components
+66. Debugging LWC’s
+67. LWC Security
+68. LWC Best Practices
+69. Project: Building a Portfolio Site using LWC’s in Experience Cloud
+70. GraphQL API
+71. FileDownload API
+72. Location Services API
+73. Barcode Scanner API
+74. Document Scanner API
+75. NFC Service API
+76. Biometric service API
+77. AppReviewService API
+
     
 ***   
 
