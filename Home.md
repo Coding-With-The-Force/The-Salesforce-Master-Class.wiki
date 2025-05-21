@@ -1,4 +1,4 @@
-Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy! Below is a table of contents to help you easily find additional information about each video covered throughout the course. 
+Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the most in depth Salesforce udemy course ever created (still in progress)! Below is a table of contents to help you easily find additional information about each video covered throughout the course. 
 
 ***
 
