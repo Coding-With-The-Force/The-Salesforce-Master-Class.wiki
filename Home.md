@@ -41,6 +41,65 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy! Belo
 6) How to setup an org for multiple languages and time zones   
 7) How to view the storage limits in your org   
 
+**_Section 2: Users in Salesforce_**   
+
+0) What are users in Salesforce?
+1) How to create a user
+2) How to reset a users password
+3) How to check if a user successfully logged in
+4) How to proxy login as a user in Salesforce
+5) User license assignments and how they impact your users
+
+**_Section 3: Objects and Fields_**    
+
+0) What are objects?
+1) Difference between standard and custom object.
+2) How to create custom objects.
+3) What are fields?
+4) The difference between standard and custom fields
+5) How to create fields
+6) What are the different field types?
+7) What are global value sets?
+8) How to setup a global value set and use it with a picklist field
+9) How to edit your fields after you create them.
+10) How to edit standard fields
+11) How to edit the names field
+12) How to change the names of standard objects
+13) What are object relationships?
+14) How to setup object relationships
+15) The differences between master detail and lookup relationships
+16) Unique characteristics of standard OOTB master detail objects
+17) Viewing objects via the schema builder
+18) Viewing objects via the dev console
+19) Assignment: Create two objects that are related to each other and add some fields    
+
+**_Section 4: Page layouts and record types:_**
+1) What are page layouts?
+2) How to create page layouts
+3) What are record types
+4) How to create record types
+5) How to map page layouts to record types
+6) Assignment: Create Record Type and Page layout and map them
+
+**_Section 5: Quick Actions, Buttons, Links_**
+1) What are quick actions, buttons and links?
+2) How to create them
+3) How to add them to a page layout
+4) What are global quick actions
+5) Difference between a global quick action and an object quick action
+6) Assignment: Create a quick action and a global action and assign both to the page layout.
+
+**_Section 5: Lightning App Builder_**
+1) What is the lightning app builder?
+2) The difference between a page layout and a lightning record edit page.
+3) How to create a lightning app builder record page
+4) The different components you can use on a lightning record page
+5) How to use conditional rendering on a lightning app builder page.
+6) What are dynamic forms
+7) When and why to use dynamic forms over page layouts record type assignments
+8) What are dynamic actions
+9) How to activate and assign a lightning record page
+10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms
 
 ***   
 
