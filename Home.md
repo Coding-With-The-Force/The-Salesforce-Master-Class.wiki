@@ -39,7 +39,9 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 4) How to setup a sandbox org (even when your business can't afford sandboxes)    
 5) What is "Company Information" and how to set it up   
 6) How to setup an org for multiple languages and time zones   
-7) How to view the storage limits in your org   
+7) How to view the storage limits in your org
+8) How to set the orgs UI Settings  
+9) How to set the theme and branding of your org 
 
 **_Section 2: Users in Salesforce_**   
 
@@ -57,21 +59,25 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 2) How to create custom objects.
 3) What are fields?
 4) The difference between standard and custom fields
+5) Big Objects and their limitations
 5) How to create fields
 6) What are the different field types?
 7) What are global value sets?
 8) How to setup a global value set and use it with a picklist field
-9) How to edit your fields after you create them.
-10) How to edit standard fields
-11) How to edit the names field
-12) How to change the names of standard objects
-13) What are object relationships?
-14) How to setup object relationships
-15) The differences between master detail and lookup relationships
-16) Unique characteristics of standard OOTB master detail objects
-17) Viewing objects via the schema builder
-18) Viewing objects via the dev console
-19) Assignment: Create two objects that are related to each other and add some fields    
+9) State and Country Picklists
+10) Custom Address field activation
+11) How to edit your fields after you create them.
+12) How to edit standard fields
+13) How to edit the names field
+14) How to change the names of standard objects
+15) What are object relationships?
+16) How to setup object relationships
+17) The differences between master detail and lookup relationships
+18) Unique characteristics of standard OOTB master detail objects
+19) Viewing objects via the schema builder
+20) Viewing objects via the dev console
+21) How to setup field history tracking on an object
+21) Assignment: Create two objects that are related to each other and add some fields    
 
 **_Section 4: Page layouts and record types:_**
 1) What are page layouts?
@@ -89,7 +95,7 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 5) Difference between a global quick action and an object quick action
 6) Assignment: Create a quick action and a global action and assign both to the page layout.
 
-**_Section 5: Lightning App Builder_**
+**_Section 6: Lightning App Builder_**
 1) What is the lightning app builder?
 2) The difference between a page layout and a lightning record edit page.
 3) How to create a lightning app builder record page
@@ -101,7 +107,7 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 9) How to activate and assign a lightning record page
 10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms
 
-_**Section 6: Profiles and Permission Sets**_
+_**Section 7: Profiles and Permission Sets**_
 1) What is a profile
 2) How to create and assign a profile
 3) What is a permission set
@@ -114,7 +120,7 @@ _**Section 6: Profiles and Permission Sets**_
 10) Custom Permissions
 11) When to use profiles and perm set groups
 
-_**Section 7: Record Access**_
+_**Section 8: Record Access**_
 1) What is record access
 2) The record access pyramid
 3) What is the OWD and how to use it
@@ -135,7 +141,7 @@ _**Section 7: Record Access**_
 18) The many other ways to grant users record access
 19) How to view what users have access to a record and why
 
-_**Section 8: List views**_
+_**Section 9: List views**_
 
 1) What are list views
 2) How to grant users access to create them
@@ -145,13 +151,18 @@ _**Section 8: List views**_
 6) Why you might see list views you didn’t create
 
 
-_**Section 9: Paths**_
+_**Section 10: Paths**_
 
 1) What are paths and when to use them?
 2) How to setup a path
-3) How to add a path to a page layout  
+3) How to add a path to a page layout   
 
-_**Section 10: Reports and Dashboards**_
+_**Section 11: Approval Processes**_   
+
+1) What are approval processes?   
+2) How to setup approval processes
+
+_**Section 12: Reports and Dashboards**_
 
 1) What are reports?
 2) What are report folders?
@@ -168,7 +179,7 @@ _**Section 10: Reports and Dashboards**_
 13) How to put a dashboard on a page layout
 14) Dashboard limitations  
 
-**_Accounts and Contacts_**  
+**_Section 13: Accounts and Contacts_**  
 
 0) What Salesforce licenses can use the account and contact objects
 1) What are Accounts
@@ -179,7 +190,14 @@ _**Section 10: Reports and Dashboards**_
 6) What are Contact roles
 7) What is the Account Relationship Object?
 
-**_Sales Cloud_**
+**_Section 14: Chatter_**   
+1) What is chatter?   
+2) How to setup chatter on Salesforce page layouts   
+3) How to grant users access to chatter   
+4) What are chatter groups?   
+5) How to provide chatter direct messaging
+
+**_Section 15: Sales Cloud_**
 
 1) What is Sales Cloud?
 2) What license do you need to use Sales Cloud?
@@ -225,13 +243,13 @@ _**Section 10: Reports and Dashboards**_
 5) How to setup case assignment rules
 6) How to setup Email to Case
 7) How to setup Web to Case
-
-
 8) What is Omni-Channel?
 9) What is Salesforce Chat?
 10) What are Knowledge Articles
+11) Quick Text
 
 **_Experience Cloud_**
+
 
 **_Emailing_**
 
@@ -246,12 +264,71 @@ _**Section 10: Reports and Dashboards**_
 9) How to send mass emails
 10) How to send flow emails
 
-**_Flows_**
+**_Flows_**  
 
-**_SSO Login Setup_**
+000) Login Flows 
 
-**_AppExchange_**
+**_Retired Automation Processes (Workflow & Process Builder)_**
 
+**_Omni Studio_**
+
+**_SSO Login Setup_**  
+
+**_Org Security Settings_**   
+
+1) Session Settings 
+2) Session Management
+3) Password Policies   
+4) What is Event Montioring   
+5) How to setup Transaction Security Policies   
+6) How to setup Event Monitor Reports   
+7) Files Security 
+8) Platform Encryption   
+9) Field PII Settings
+10) Field Audit Trail
+
+**_Creating Translations for Users_**   
+
+1) What is the Translation Workbench?
+2) How to use the translation workbench   
+3) What are Experience Cloud Site Translations   
+4) How to setup Experience Cloud Site Translations
+
+**_Managing Duplicates_**   
+
+1) How to setup Matching Rules   
+2) How to setup Duplicate Rules   
+
+**_Managing Salesforce Releases_**
+
+1) Salesforce Release Updates (in setup)   
+2) Salesforce Release Notes
+
+**_Mass Updating Data In Salesforce_**
+
+1) Mass Delete Functionality in Setup   
+2) Mass Transfer Functionality in Setup   
+3) Mass Account and Opp Team Reassignments in Setup
+4) Mass Address Updates   
+5) The Data Wizard   
+6) The Data Loader    
+
+**_Salesforce Offline Access_**   
+
+1) What is Briefcase Builder   
+2) How to setup a Briefcase
+
+**_Salesforce Mobile App_**
+
+1) How to install the mobile app   
+2) How to setup the mobile app for your users    
+3) The Mobile Apps Offline Features
+
+**_Managed Packages & The AppExchange_**
+
+1) What is a Managed Package?
+2) What is the AppExchange?
+3) How to install a managed package from the appexchange   
 
 ***   
 
