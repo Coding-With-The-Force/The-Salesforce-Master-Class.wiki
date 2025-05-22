@@ -447,155 +447,96 @@ _**Section 1: Apex Basic Concepts**_
 9) Best Practices for Triggers
 10) Trigger Example Project - Auto generating tasks for records
 
-L) Apex Tests
-
-Why Test Classes are a Developers Best Friend
-
-The Salesforce Minimum Requirements for Test Classes and Why They aren’t enough
-
-Creating a Simple Apex Test Class
-
-The SeeAllData Decorator and Why you Should never use it
-
-When to use the TestSetup Method and its Limitations
-
-What Test.startTest and Test.stopTest are for
-
-What are assertions?
-
-Using Data Factories to Create Test Data
-
-Refactoring our Simple Test Class with our new Knowledge
-
-What is an Integration test?
-
-What is a Unit Test?
-
-When to use a Unit Test and an Integration Test
-
-M) Building a Mapping Application
-
-Creating Service Classes for our Mapping Application
-
-Creating a Controller for our Mapping Application
-
-How to Display and Run the Mapping Application in the Org
-
-Creating test classes for our mapping application
-
-N) The Basics of Integrations in Apex
-
-What is an Integration?
-
-What is REST?
-
-What is SOAP?
-
-REST vs SOAP
-
-How to use Postman to test Integrations
-
-What are Named Credentials?
-
-What is a Wrapper Class?
-
-Using JSON2Apex to Automatically Create Wrapper Classes
-
-REST Integration Example
-
-SOAP Integration Example
-
-Creating Test Classes for Integrations
-
-O) Example REST Integration Project - Connecting Salesforce to GitHub
-
-Setting up our named credential
-
-Testing our connection with postman
-
-Creating our JSON Wrapper Class
-
-Creating our integration service class
-
-Testing our Integration service class
-
-P) Example SOAP Integration Project
-
-Setting up the WSDLs
-
-Testing our connection with SOAP UI
-
-Creating our integration service class
-
-Testing our integration service class
-
-Q) The Basics of Async Apex
-
-What is Async Apex?
-
-What is a Batch Class?
-
-Batch Class Example
-
-What is a Scheduled Class?
-
-Scheduled Class Example
-
-What is Queueable Apex?
-
-Queueable Apex Example
-
-What is a future method?
-
-Future Method Example
-
-What are platform Events?
-
-Platform Events Example
-
-R) Async Apex Example Project - Scheduling a Batch Update
-
-Creating our service class to update our records
-
-Creating our batch class to operate on our records
-
-Creating our scheduled class
-
-Scheduling options for our scheduled class
-
-Testing our classes
-
-S) The Order of Operations in Salesforce
-
-Understanding How the Order Operations really works in Salesforce
-
-Order of Operations Examples
-
-T) The Most Common Salesforce Limits
-
-What are limits in Salesforce?
-
-SOQL Limits and how to avoid them
-
-DML Limits and how to avoid them
-
-CPU Timeout Limits and how to avoid them
-
-Integration Limits and how to avoid them
-
-U) The Basics Of Clean Code
-
-Why methods should be small
-
-Why methods should only do one thing
-
-Why naming this well is critical
-
-When and why you should leave comments
-
-Why separating concerns is important
-
-The SOLID Principles
+**_Section 9: Apex Tests_**
+
+1) Why Test Classes are a Developers Best Friend
+2) The Salesforce Minimum Requirements for Test Classes and Why They aren’t enough
+3) Creating a Simple Apex Test Class
+4) The SeeAllData Decorator and Why you Should never use it
+5) When to use the TestSetup Method and its Limitations
+6) What Test.startTest and Test.stopTest are for
+7) What are assertions?
+8) Using Data Factories to Create Test Data
+9) Refactoring our Simple Test Class with our new Knowledge
+10) What is an Integration test?
+11) What is a Unit Test?
+12) When to use a Unit Test and an Integration Test
+
+**_Section 10: Building a Mapping Application_**
+
+1) Creating Service Classes for our Mapping Application
+2) Creating a Controller for our Mapping Application
+3) How to Display and Run the Mapping Application in the Org
+4) Creating test classes for our mapping application
+
+**_Section 11: The Basics of Integrations in Apex_**
+
+1) What is an Integration?
+2) What is REST?
+3) What is SOAP?
+4) REST vs SOAP
+5) How to use Postman to test Integrations
+6) What are Named Credentials?
+7) What is a Wrapper Class?
+8) Using JSON2Apex to Automatically Create Wrapper Classes
+9) REST Integration Example
+10) SOAP Integration Example
+11) Creating Test Classes for Integrations
+
+**_Section 12: Example REST Integration Project - Connecting Salesforce to GitHub_**
+
+1) Setting up our named credential
+2) Testing our connection with postman
+3) Creating our JSON Wrapper Class
+4) Creating our integration service class
+5) Testing our Integration service class
+
+**_Section 13: Example SOAP Integration Project_**
+
+1) Setting up the WSDLs
+2) Testing our connection with SOAP UI
+3) Creating our integration service class
+4) Testing our integration service class
+
+**_Section 14: The Basics of Async Apex_**
+
+1) What is Async Apex?
+2) How to setup a batch class
+3) How to setup a scheduled class
+4) How to setup a queueable class
+5) How to setup a future method
+6) What are platform Events?
+7) How to setup a platform event
+
+**_Section 15: Async Apex Example Project - Scheduling a Batch Update_**
+
+1) Creating our service class to update our records
+2) Creating our batch class to operate on our records
+3) Creating our scheduled class
+4) Scheduling options for our scheduled class
+5) Testing our classes
+
+**_Section 16: The Order of Operations in Salesforce_**
+
+1) Understanding How the Order Operations really works in Salesforce
+2) Order of Operations Examples
+
+**_Section 17: The Most Common Salesforce Limits_**
+
+1) What are limits in Salesforce?
+2) SOQL Limits and how to avoid them
+3) DML Limits and how to avoid them
+4) CPU Timeout Limits and how to avoid them
+5) Integration Limits and how to avoid them
+
+**_Section 18: The Basics Of Clean Code_**
+
+1) Why methods should be small
+2) Why methods should only do one thing
+3) Why naming this well is critical
+4) When and why you should leave comments
+5) Why separating concerns is important
+6) The SOLID Principles
 
 ***   
 
@@ -603,7 +544,8 @@ The SOLID Principles
 
 ***
 
-**_Section 1: The Basics of LWC's_***   
+**_Section 1: The Basics of LWC's_*** 
+  
 1) What are LWC’s?    
 2) When to use LWC vs Aura    
 3) The difference between front and backend code   
