@@ -538,6 +538,28 @@ _**Section 1: Apex Basic Concepts**_
 5) Why separating concerns is important
 6) The SOLID Principles
 
+
+D) The Salesforce API’s (the difference between each, when to use them and how)
+E) Advanced SOQL
+F) Object Oriented Concepts
+G) Design Patterns
+H) Separation of Concerns
+I) The Apex Common Library
+J) Abstract Development Project
+K) Unit Testing in Salesforce
+L) SFDX (What it is and what it is not)
+M) The Salesforce CLI
+N) Scratch Orgs
+O) Unlocked Packages
+P) Writing Apex with Bulk Transactions in mind
+Q) ETL Tools
+R)The Power of Version Control (Git)
+S) An Introduction to CI/CD
+T) Setting up a CI/CD Pipeline - Example Project
+U) Designing your Org for the Future
+V) Useful Open Source Libraries
+W) How to Be an Effective Tech Lead or Tech Arch
+
 ***   
 
 **<p align="center">Topic 3: The Complete Guide To Lightning Web Components<p>**
