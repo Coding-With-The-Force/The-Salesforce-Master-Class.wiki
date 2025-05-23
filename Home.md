@@ -284,14 +284,30 @@ _**Section 14: Reports and Dashboards**_
 **_Experience Cloud_**
 
 1) What is Experience Cloud    
-2) How to create an experience cloud site    
-3) How to navigate the builder   
-4) How to navigate the admin panel   
-5) How to setup the site settings    
-6) How to setup a custom domain for your site   
-7) How to customize your theme and branding    
-8)
-
+2) How to create an experience cloud site  
+3) The major differences between an Aura and LWR site  
+4) How to navigate the builder 
+5) An overview of the builders available components for pages  
+6) How to navigate the admin panel   
+7) How to setup the site settings    
+8) How to customize your theme and branding  
+9) How to configure the nav bar and header   
+10) How to customize the search bar 
+11) How to navigate and create pages  
+12) How to setup audiences for your site   
+13) How to setup your sites guest user and make a page publicly accessible
+14) How to setup social sign on (facebook, google, etc)  
+15) How to setup security and privacy for your site
+16) How to setup sharing and security for your users for your site 
+17) How to setup translations for your experience cloud site
+18) How to set head markup in your pages dynamically for good search results   
+19) How to setup Google Analytics for your site
+20) How to setup and use Salesforce CMS for your site
+21) How to setup gamification for your site
+22) How to setup moderation for your site
+23) How to setup a custom domain for your site  
+24) How to deploy an experience cloud bundle 
+25) How to activate and publish your site 
 
 **_Emailing_**
 
@@ -309,13 +325,41 @@ _**Section 14: Reports and Dashboards**_
 
 **_Flows_**  
 
-000) Login Flows 
+1) What are flows?
+2) The benefits and drawbacks of flows
+3) How to create a flow
+4) The six major flow types and when to use them
+5) What are flow resources and how to set them up   
+6) Flow Interaction Elements Overview  
+7) Flow Logic Elements Overview
+8) Flow Data Elements Overview  
+9) Create a record triggered flow  
+10) Create a Screen Flow   
+11) Create a Scheduled Trigger Flow
+12) Create an auto-launched flow 
+13) How to create a login flow 
+14) When to create a sub-flow
+15) Flow Fault Paths   
+16) Debugging a flow
+17) Emailing in flows
+18) The flow trigger explorer   
+19) Automation Lightning App
+20) Flow best practices      
+21) PROJECT: Create a screen flow for users to create a case in an experience cloud site   
+22) PROJECT: Create a record triggered flow that creates tasks for certain opportunities
 
 **_Retired Automation Processes (Workflow & Process Builder)_**
 
 **_Omni Studio_**
 
-**_SSO Login Setup_**  
+**_User Authentication and Single Sign-On Setup_**    
+
+1) What is Single Sign-On
+2) What is two factor authentication   
+3) What is Okta     
+4) How to setup Okta with Salesforce  
+5) How to add sso authentication to experience cloud sites 
+5) PROJECT: Setup Ping Federate with Salesforce
 
 **_Org Security Settings_**   
 
