@@ -42,6 +42,7 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 7) How to view the storage limits in your org
 8) How to set the orgs UI Settings  
 9) How to set the theme and branding of your org 
+10) How to set your orgs business hours
 
 **_Section 2: Users in Salesforce_**   
 
@@ -105,9 +106,14 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 7) When and why to use dynamic forms over page layouts record type assignments
 8) What are dynamic actions
 9) How to activate and assign a lightning record page
-10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms
+10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms   
 
-_**Section 7: Profiles and Permission Sets**_
+_**Section 7: Apps and Tabs**_   
+
+1) What are apps and how to set them up
+2) What are tabs and how to set them up
+
+_**Section 8: Profiles and Permission Sets**_
 1) What is a profile
 2) How to create and assign a profile
 3) What is a permission set
@@ -120,7 +126,7 @@ _**Section 7: Profiles and Permission Sets**_
 10) Custom Permissions
 11) When to use profiles and perm set groups
 
-_**Section 8: Record Access**_
+_**Section 9: Record Access**_
 1) What is record access
 2) The record access pyramid
 3) What is the OWD and how to use it
@@ -141,7 +147,7 @@ _**Section 8: Record Access**_
 18) The many other ways to grant users record access
 19) How to view what users have access to a record and why
 
-_**Section 9: List views**_
+_**Section 10: List views**_
 
 1) What are list views
 2) How to grant users access to create them
@@ -151,18 +157,23 @@ _**Section 9: List views**_
 6) Why you might see list views you didn’t create
 
 
-_**Section 10: Paths**_
+_**Section 11: Paths**_
 
 1) What are paths and when to use them?
 2) How to setup a path
 3) How to add a path to a page layout   
 
-_**Section 11: Approval Processes**_   
+_**Section 12: Approval Processes**_   
 
 1) What are approval processes?   
 2) How to setup approval processes
 
-_**Section 12: Reports and Dashboards**_
+**_Section 13: Topics**_    
+
+1) What are Topics
+2) How to setup topics
+
+_**Section 14: Reports and Dashboards**_
 
 1) What are reports?
 2) What are report folders?
@@ -179,7 +190,7 @@ _**Section 12: Reports and Dashboards**_
 13) How to put a dashboard on a page layout
 14) Dashboard limitations  
 
-**_Section 13: Accounts and Contacts_**  
+**_Section 15: Accounts and Contacts_**  
 
 0) What Salesforce licenses can use the account and contact objects
 1) What are Accounts
@@ -190,14 +201,14 @@ _**Section 12: Reports and Dashboards**_
 6) What are Contact roles
 7) What is the Account Relationship Object?
 
-**_Section 14: Chatter_**   
+**_Section 16: Chatter_**   
 1) What is chatter?   
 2) How to setup chatter on Salesforce page layouts   
 3) How to grant users access to chatter   
 4) What are chatter groups?   
 5) How to provide chatter direct messaging
 
-**_Section 15: Sales Cloud_**
+**_Section 17: Sales Cloud_**
 
 1) What is Sales Cloud?
 2) What license do you need to use Sales Cloud?
@@ -232,23 +243,54 @@ _**Section 12: Reports and Dashboards**_
 31) What are Contracts
 32) What is Enterprise Territory Management?
 33) How to setup ETM
-34) How to setup ETM rules
+34) How to setup ETM rules   
+35) What is CPQ   
+36) What is Revenue Management Cloud   
+37) What are Sales Cloud Engagement and Sales Cloud Voice?
 
-**_Service Cloud_**
+**_Section 18: Service Cloud_**
 
 1) What is Service Cloud?
 2) What licenses are needed for Service Cloud?
 3) What is the Case object?
 4) How to setup case auto response rules
 5) How to setup case assignment rules
+6) How to setup case escalation rules
 6) How to setup Email to Case
 7) How to setup Web to Case
-8) What is Omni-Channel?
-9) What is Salesforce Chat?
-10) What are Knowledge Articles
-11) Quick Text
+8) How to Setup Case Teams
+9) What is the Case Comments Object
+10) Case Contact Roles
+10) What are Case Swarms, and how to set them up
+11) How to setup Entitlements and Milestones
+12) How to setup Service Contracts
+13) The Work Order objects
+14) What is Omni-Channel?
+15) How to setup omni-channel   
+16) How to setup omni-channel supervisor
+17) What is Salesforce Chat?
+18) What are Knowledge Articles
+19) How to setup knowledge article data categories
+19) How to setup case knowledge article suggestions   
+20) Knowledge Article Translations
+21) Knowledge Article Approvals
+22) What is Quick Text
+23) What are Surveys and how to set them up
+24) What is Service Cloud Voice?
+25) How to setup Service Cloud Voice with Amazon Connect
+26) What is Field Service Lightning
+27) What is Digital Engagement
 
 **_Experience Cloud_**
+
+1) What is Experience Cloud    
+2) How to create an experience cloud site    
+3) How to navigate the builder   
+4) How to navigate the admin panel   
+5) How to setup the site settings    
+6) How to setup a custom domain for your site   
+7) How to customize your theme and branding    
+8)
 
 
 **_Emailing_**
@@ -263,6 +305,7 @@ _**Section 12: Reports and Dashboards**_
 8) How to send list emails
 9) How to send mass emails
 10) How to send flow emails
+11) The email message object
 
 **_Flows_**  
 
@@ -329,6 +372,8 @@ _**Section 12: Reports and Dashboards**_
 1) What is a Managed Package?
 2) What is the AppExchange?
 3) How to install a managed package from the appexchange   
+
+**_Agentforce for Admins_**  
 
 ***   
 
@@ -536,7 +581,9 @@ _**Section 1: Apex Basic Concepts**_
 3) Why naming this well is critical
 4) When and why you should leave comments
 5) Why separating concerns is important
-6) The SOLID Principles
+6) The SOLID Principles    
+
+**_Agentforce for Devs_**
 
 
 D) The Salesforce API’s (the difference between each, when to use them and how)
