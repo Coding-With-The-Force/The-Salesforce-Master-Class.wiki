@@ -168,23 +168,28 @@ _**Section 10: List views**_
 4) List view limitations
 5) Why you might not want users to create list views
 6) Why you might see list views you didn’t create
+7) Section Notes
 
 
 _**Section 11: Paths**_
 
 1) What are paths and when to use them?
 2) How to setup a path
-3) How to add a path to a page layout   
+3) How to add a path to a page layout
+4) Section Notes
 
 _**Section 12: Approval Processes**_   
 
 1) What are approval processes?   
 2) How to setup approval processes
+3) Section Notes
+4) PROJECT: Setup an approval process on the Opportunity object    
 
 **_Section 13: Topics**_    
 
 1) What are Topics
 2) How to setup topics
+3) Section Notes
 
 _**Section 14: Reports and Dashboards**_
 
@@ -202,6 +207,8 @@ _**Section 14: Reports and Dashboards**_
 12) How to create a dashboard
 13) How to put a dashboard on a page layout
 14) Dashboard limitations  
+15) Section Notes
+16) PROJECT: Setup a custom report type and setup a scheduled report for users
 
 **_Section 15: Accounts and Contacts_**  
 
@@ -213,6 +220,7 @@ _**Section 14: Reports and Dashboards**_
 5) What are Account Contact relationships
 6) What are Contact roles
 7) What is the Account Relationship Object?
+8) Section Notes
 
 **_Section 16: Chatter_**   
 1) What is chatter?   
@@ -220,6 +228,7 @@ _**Section 14: Reports and Dashboards**_
 3) How to grant users access to chatter   
 4) What are chatter groups?   
 5) How to provide chatter direct messaging
+6) Section Notes   
 
 **_Section 17: Sales Cloud_**
 
@@ -259,7 +268,9 @@ _**Section 14: Reports and Dashboards**_
 34) How to setup ETM rules   
 35) What is CPQ   
 36) What is Revenue Management Cloud   
-37) What are Sales Cloud Engagement and Sales Cloud Voice?
+37) What are Sales Cloud Engagement and Sales Cloud Voice?   
+38) Section Notes
+39) PROJECT: Setup a Sales Cloud implementation
 
 **_Section 18: Service Cloud_**
 
@@ -293,8 +304,10 @@ _**Section 14: Reports and Dashboards**_
 25) How to setup Service Cloud Voice with Amazon Connect
 26) What is Field Service Lightning
 27) What is Digital Engagement
+28) Section Notes   
+29) PROJECT: Setup a Service Cloud Implementation
 
-**_Experience Cloud_**
+**_Section 19: Experience Cloud_**
 
 1) What is Experience Cloud    
 2) How to create an experience cloud site  
@@ -321,8 +334,10 @@ _**Section 14: Reports and Dashboards**_
 23) How to setup a custom domain for your site  
 24) How to deploy an experience cloud bundle 
 25) How to activate and publish your site 
+26) Section Notes   
+27) PROJECT: Setup an experience cloud site for help desk inquiries
 
-**_Emailing_**
+**_Section 20: Emailing_**
 
 1) Deliverability settings in Salesforce
 2) How to create email templates
@@ -334,9 +349,10 @@ _**Section 14: Reports and Dashboards**_
 8) How to send list emails
 9) How to send mass emails
 10) How to send flow emails
-11) The email message object
+11) The email message object  
+12) Section Notes     
 
-**_Flows_**  
+**_Section 21: Flows_**  
 
 1) What are flows?
 2) The benefits and drawbacks of flows
@@ -357,15 +373,20 @@ _**Section 14: Reports and Dashboards**_
 17) Emailing in flows
 18) The flow trigger explorer   
 19) Automation Lightning App
-20) Flow best practices      
-21) PROJECT: Create a screen flow for users to create a case in an experience cloud site   
-22) PROJECT: Create a record triggered flow that creates tasks for certain opportunities
+20) Flow best practices   
+21) Section Notes    
+22) PROJECT: Create a screen flow for users to create a case in an experience cloud site   
+23) PROJECT: Create a record triggered flow that creates tasks for certain opportunities
 
-**_Retired Automation Processes (Workflow & Process Builder)_**
+**_Section 22: Retired Automation Processes (Workflow & Process Builder)_**    
 
-**_Omni Studio_**
+1) What are workflows and process builders?   
+2) How to create a workflow   
+3) How to create a process builder   
 
-**_User Authentication and Single Sign-On Setup_**    
+**_Section 23: Omni Studio_**
+
+**_Section 24: User Authentication and Single Sign-On Setup_**    
 
 1) What is Single Sign-On
 2) What is two factor authentication   
@@ -374,7 +395,7 @@ _**Section 14: Reports and Dashboards**_
 5) How to add sso authentication to experience cloud sites 
 5) PROJECT: Setup Ping Federate with Salesforce
 
-**_Org Security Settings_**   
+**_Section 25: Org Security Settings_**   
 
 1) Session Settings 
 2) Session Management
@@ -387,24 +408,24 @@ _**Section 14: Reports and Dashboards**_
 9) Field PII Settings
 10) Field Audit Trail
 
-**_Creating Translations for Users_**   
+**_Section 26: Creating Translations for Users_**   
 
 1) What is the Translation Workbench?
 2) How to use the translation workbench   
 3) What are Experience Cloud Site Translations   
 4) How to setup Experience Cloud Site Translations
 
-**_Managing Duplicates_**   
+**_Section 27: Managing Duplicates_**   
 
 1) How to setup Matching Rules   
 2) How to setup Duplicate Rules   
 
-**_Managing Salesforce Releases_**
+**_Section 28: Managing Salesforce Releases_**
 
 1) Salesforce Release Updates (in setup)   
 2) Salesforce Release Notes
 
-**_Mass Updating Data In Salesforce_**
+**_Section 29: Mass Updating Data In Salesforce_**
 
 1) Mass Delete Functionality in Setup   
 2) Mass Transfer Functionality in Setup   
@@ -413,24 +434,24 @@ _**Section 14: Reports and Dashboards**_
 5) The Data Wizard   
 6) The Data Loader    
 
-**_Salesforce Offline Access_**   
+**_Section 30: Salesforce Offline Access_**   
 
 1) What is Briefcase Builder   
 2) How to setup a Briefcase
 
-**_Salesforce Mobile App_**
+**_Section 31: Salesforce Mobile App_**
 
 1) How to install the mobile app   
 2) How to setup the mobile app for your users    
 3) The Mobile Apps Offline Features
 
-**_Managed Packages & The AppExchange_**
+**_Section 32: Managed Packages & The AppExchange_**
 
 1) What is a Managed Package?
 2) What is the AppExchange?
 3) How to install a managed package from the appexchange   
 
-**_Agentforce for Admins_**  
+**_Section 33: Agentforce for Admins_**  
 
 ***   
 
