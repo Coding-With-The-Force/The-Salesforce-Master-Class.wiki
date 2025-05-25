@@ -726,7 +726,7 @@ _**Section 1: Apex Basic Concepts**_
 
 ***
 
-**_Section 1: The Basics of LWC's_*** 
+**_Section 1: The Basics of LWC's_** 
   
 1) What are LWC’s?    
 2) When to use LWC vs Aura    
