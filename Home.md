@@ -22,7 +22,9 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 6) An overview of every major Salesforce product and why you might use each one   
 7) The Ranking Salesforce Products from the best to the worst   
 8) Tips for negotiating your Salesforce contract pricing   
-9) How to properly staff a Salesforce Org (Understanding roles in the Salesforce ecosystem)   
+9) How to properly staff a Salesforce Org (Understanding roles in the Salesforce ecosystem   
+10) Section Notes   
+11) PROJECT: Determine the right user licenses and org type for three clients
 
 ***   
 
@@ -43,6 +45,8 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 8) How to set the orgs UI Settings  
 9) How to set the theme and branding of your org 
 10) How to set your orgs business hours
+11) Section Notes   
+12) PROJECT: Create and setup a fictional company's org
 
 **_Section 2: Users in Salesforce_**   
 
@@ -52,6 +56,7 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 3) How to check if a user successfully logged in
 4) How to proxy login as a user in Salesforce
 5) User license assignments and how they impact your users
+6) Section Notes
 
 **_Section 3: Objects and Fields_**    
 
@@ -78,7 +83,8 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 19) Viewing objects via the schema builder
 20) Viewing objects via the dev console
 21) How to setup field history tracking on an object
-21) Assignment: Create two objects that are related to each other and add some fields    
+22) Section Notes
+23) PROJECT: Create two objects that are related to each other and add some fields    
 
 **_Section 4: Page layouts and record types:_**
 1) What are page layouts?
@@ -86,7 +92,8 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 3) What are record types
 4) How to create record types
 5) How to map page layouts to record types
-6) Assignment: Create Record Type and Page layout and map them
+6) Section Notes
+7) PROJECT: Create Record Type and Page layout and map them
 
 **_Section 5: Quick Actions, Buttons, Links_**
 1) What are quick actions, buttons and links?
@@ -94,7 +101,8 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 3) How to add them to a page layout
 4) What are global quick actions
 5) Difference between a global quick action and an object quick action
-6) Assignment: Create a quick action and a global action and assign both to the page layout.
+6) Section Notes
+7) PROJECT: Create a quick action and a global action and assign both to the page layout.
 
 **_Section 6: Lightning App Builder_**
 1) What is the lightning app builder?
@@ -106,7 +114,8 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 7) When and why to use dynamic forms over page layouts record type assignments
 8) What are dynamic actions
 9) How to activate and assign a lightning record page
-10) Assignment: Create a lightning record page that uses dynamic actions and dynamic forms   
+10) Section Notes
+11) PROJECT: Create a lightning record page that uses dynamic actions and dynamic forms   
 
 _**Section 7: Apps and Tabs**_   
 
@@ -125,6 +134,8 @@ _**Section 8: Profiles and Permission Sets**_
 9) Apex Class Access
 10) Custom Permissions
 11) When to use profiles and perm set groups
+12) Section Notes    
+13) PROJECT: Setup permissions for 2 user personas
 
 _**Section 9: Record Access**_
 1) What is record access
@@ -145,7 +156,9 @@ _**Section 9: Record Access**_
 16) What are Sharing Groups?
 17) How to create sharing groups
 18) The many other ways to grant users record access
-19) How to view what users have access to a record and why
+19) How to view what users have access to a record and why   
+20) Section Notes
+21) PROJECT: Setup record access for two user personas
 
 _**Section 10: List views**_
 
