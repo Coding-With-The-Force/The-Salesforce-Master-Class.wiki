@@ -384,7 +384,18 @@ _**Section 14: Reports and Dashboards**_
 2) How to create a workflow   
 3) How to create a process builder   
 
-**_Section 23: Omni Studio_**
+**_Section 23: Omni Studio_**    
+
+1) What is omnistudio?   
+2) How to create a flexcard   
+3) How to create an omni-script   
+4) How to setup a data mapper (data raptor)   
+5) How to setup an integration procedure   
+6) How to use the business rules engine   
+7) Section Notes   
+8) PROJECT: Create a flexcard to display data to users   
+9) PROJECT: Create an omni-script to allow users to input data
+
 
 **_Section 24: User Authentication and Single Sign-On Setup_**    
 
@@ -451,7 +462,16 @@ _**Section 14: Reports and Dashboards**_
 2) What is the AppExchange?
 3) How to install a managed package from the appexchange   
 
-**_Section 33: Agentforce for Admins_**  
+**_Section 33: Data Cloud and Agentforce for Admins_**   
+
+1) What is Data Cloud? 
+2) The basics of data cloud 
+3) Setup data cloud to prep for agentforce
+1) What is Agentforce?   
+2) How to use prompt builder   
+3) How to setup an agentforce agent and deploy it   
+4) Setup an agent with omni-channel and have it manage cases   
+5) Section Notes
 
 ***   
 
@@ -486,6 +506,8 @@ _**Section 1: Apex Basic Concepts**_
 23) The Public Keyword
 24) The Protected Keyword
 25) The Private Keyword
+26) Section Notes
+27) PROJECT: Create an apex class 
 
 **_Section 2: Conditional Statements and Collection Iteration_**
 
@@ -544,7 +566,7 @@ _**Section 1: Apex Basic Concepts**_
 5) How and when to use System.debug
 6) How and when to use code chunking
 7) How to use the Dev Console Log Panel to Id code bottlenecks
-8) Project: Your First Debugging Nightmare
+8) PROJECT: Your First Debugging Nightmare
 
 **_Section 7: The Basics of Programmatic Security_**
 
@@ -555,7 +577,8 @@ _**Section 1: Apex Basic Concepts**_
 5) What is Apex Custom Sharing?
 6) When to use Apex Custom Sharing?
 7) Standard Object Apex Custom Sharing Drawbacks
-8) Apex Custom Sharing example
+8) Apex Custom Sharing example   
+9) PROJECT: Setting up an apex class to respect object, field, and record security
 
 **_Section 8: Apex Triggers_**
 
@@ -568,7 +591,7 @@ _**Section 1: Apex Basic Concepts**_
 7) Bulkification Example
 8) Understanding how triggers actually work
 9) Best Practices for Triggers
-10) Trigger Example Project - Auto generating tasks for records
+10) PROJECT: Auto generating tasks for records
 
 **_Section 9: Apex Tests_**
 
@@ -652,7 +675,15 @@ _**Section 1: Apex Basic Concepts**_
 4) CPU Timeout Limits and how to avoid them
 5) Integration Limits and how to avoid them
 
-**_Section 18: The Basics Of Clean Code_**
+**_Section 18: Version Control_**   
+
+1) What is version control   
+2) How to install git and setup local git   
+3) How to setup a remote repo on GitHub   
+4) Basic git commands   
+5) Section Notes
+
+**_Section 19: The Basics Of Clean Code_**
 
 1) Why methods should be small
 2) Why methods should only do one thing
@@ -661,29 +692,33 @@ _**Section 1: Apex Basic Concepts**_
 5) Why separating concerns is important
 6) The SOLID Principles    
 
-**_Agentforce for Devs_**
+**_Section 20: Agentforce for Devs_**
 
+**_Section 21: The Salesforce API’s (the difference between each, when to use them and how)_**   
 
-D) The Salesforce API’s (the difference between each, when to use them and how)
-E) Advanced SOQL
-F) Object Oriented Concepts
-G) Design Patterns
-H) Separation of Concerns
-I) The Apex Common Library
-J) Abstract Development Project
-K) Unit Testing in Salesforce
-L) SFDX (What it is and what it is not)
-M) The Salesforce CLI
-N) Scratch Orgs
-O) Unlocked Packages
-P) Writing Apex with Bulk Transactions in mind
-Q) ETL Tools
-R)The Power of Version Control (Git)
-S) An Introduction to CI/CD
-T) Setting up a CI/CD Pipeline - Example Project
-U) Designing your Org for the Future
-V) Useful Open Source Libraries
-W) How to Be an Effective Tech Lead or Tech Arch
+**_Section 22: Advanced SOQL_**   
+
+**_Section 23: Object Oriented Concepts_**   
+
+**_Section 24: Design Patterns_**   
+
+**_Section 25: Separation of Concerns_**   
+
+**_Section 26: The Apex Common Library_**
+
+**_Section 27: Unit Testing and Apex Mocks_**
+
+**_Section 28: The Salesforce CLI_**   
+
+**_Section 29: Scratch Orgs_**   
+
+**_Section 30: Unlocked Packages_**
+
+**_Section 31: Setting up a CI/CD Pipeline_**
+
+**_Section 32: Useful Open Source Libraries_**   
+
+**_Section 33: How to Be an Effective Tech Lead or Tech Arch_**
 
 ***   
 
