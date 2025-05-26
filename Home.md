@@ -704,10 +704,9 @@ _**Section 1: Apex Basic Concepts**_
 
 1) Why methods should be small
 2) Why methods should only do one thing
-3) Why naming this well is critical
+3) Why naming things well is critical
 4) When and why you should leave comments
-5) Why separating concerns is important
-6) The SOLID Principles    
+5) How to setup and use PMD   
 
 **_Section 21: Agentforce for Devs_**   
 
@@ -793,7 +792,7 @@ _**Section 1: Apex Basic Concepts**_
 
 **_Section 28: Unit Testing and Apex Mocks_**   
 
-1) What is unit testing?   
+1) What is unit testing and when to use it?   
 2) How to create a unit test without the Apex Mocks Library
 3) What is the Apex Mocks library?   
 4) How to create a unit test with the Apex Mocks Library   
@@ -801,27 +800,46 @@ _**Section 1: Apex Basic Concepts**_
 
 **_Section 29: The Salesforce CLI_**   
 
-1) What is the Salesforce CLI?   
-  
+1) What is the Salesforce CLI?  
+2) How to deploy using the Salesforce CLI   
+3) How to import data using the Salesforce CLI   
+4) How to create scratch orgs and sandboxes using the CLI   
+5) Other useful Salesforce CLI commands      
+6) Most useful Salesforce CLI plugins   
 
 **_Section 30: Scratch Orgs_**   
 
-1) What are Scratch Orgs?   
-  
+1) What are Scratch Orgs?  
+2) How to create a scratch org from an org shape     
+3) How to create a scratch org from a github repo   
+4) How to create a scratch org with unlocked packages    
 
 **_Section 31: Unlocked Packages_**   
 
 1) What are unlocked packages?
-
+2) How to create an unlocked package   
+3) How to update an unlocked package
+4) PROJECT: Use the Salesforce CLI to create an unlocked package and deploy it to a scratch org
 
 **_Section 32: Setting up a CI/CD Pipeline_**
 
-1) What is CI/CD?   
-
+1) What is CI/CD?
+2) Important things to include in a CI/CD pipeline
+3) Popular Salesforce CI/CD Tools to consider  
+4) An introduction to YAML  
+5) An introduction to Shell Scripting   
+6) How to setup a custom CI/CD pipeline using github actions  
+7) PROJECT: Setup a CI/CD pipeline to generate a scratch org and deploy your unlocked packages to it  
 
 **_Section 33: Useful Open Source Libraries_**  
 
-1) What is an open source library?
+1) What is an open source library? 
+2) The Apex Common and Apex Mocks Libraries
+3) Universal Mocker  
+4) Nebula Logger   
+5) Apex Rollup
+6) Open Source Trigger Frameworks   
+7) PROJECT: User Apex Rollup to calculate rollups on a Salesforce object
  
 ***   
 
@@ -914,7 +932,14 @@ _**Section 1: Apex Basic Concepts**_
     
 ***   
 
-**<p align="center">Topic 4: The Complete Guide To Salesforce Architecture<p>**
+**<p align="center">Topic 4: The Complete Guide To Salesforce Architecture<p>**   
+
+**_Section 1: The Basics of Salesforce Architecture_**   
+
+1) What is a Salesforce Architect   
+2) The differences between an architect and a developer   
+3) The different types of architects   
+
 
 ***
 
