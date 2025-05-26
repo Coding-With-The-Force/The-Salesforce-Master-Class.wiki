@@ -38,7 +38,7 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 1) How to navigate the Salesforce Lightning UI     
 2) How and when to navigate to the Salesforce Classic UI      
 3) The difference between sandboxes and your production org     
-4) How to setup a sandbox org (even when your business can't afford sandboxes)    
+4) How to setup a sandbox org or a scratch org   
 5) What is "Company Information" and how to set it up   
 6) How to setup an org for multiple languages and time zones   
 7) How to view the storage limits in your org
@@ -382,7 +382,19 @@ _**Section 14: Reports and Dashboards**_
 
 1) What are workflows and process builders?   
 2) How to create a workflow   
-3) How to create a process builder   
+3) How to create a process builder    
+
+**_Section 23: Deploying Changes to Production from a Sandbox or Scratch Org_**   
+
+1) What does it mean to deploy changes to production?
+2) What are change sets?  
+3) What is the Salesforce DevOps Center?   
+4) How to deploy using change sets   
+5) How to deploy using devops center   
+6) How to setup a scratch org   
+7) How to deploy using unlocked packages   
+8) How to deploy via the Salesforce CLI   
+9) PROJECT: Setup a scratch org and deploy using the Salesforce CLI
 
 **_Section 23: Omni Studio_**    
 
@@ -613,9 +625,14 @@ _**Section 1: Apex Basic Concepts**_
 1) Creating Service Classes for our Mapping Application
 2) Creating a Controller for our Mapping Application
 3) How to Display and Run the Mapping Application in the Org
-4) Creating test classes for our mapping application
+4) Creating test classes for our mapping application   
 
-**_Section 11: The Basics of Integrations in Apex_**
+**_Section 11: Creating Apex for Flows_**
+
+1) How to create an invocable action
+2) PROJECT: Create an invocable action that can be used in a flow
+
+**_Section 12: The Basics of Integrations in Apex_**
 
 1) What is an Integration?
 2) What is REST?
@@ -629,7 +646,7 @@ _**Section 1: Apex Basic Concepts**_
 10) SOAP Integration Example
 11) Creating Test Classes for Integrations
 
-**_Section 12: Example REST Integration Project - Connecting Salesforce to GitHub_**
+**_Section 13: Example REST Integration Project - Connecting Salesforce to GitHub_**
 
 1) Setting up our named credential
 2) Testing our connection with postman
@@ -637,14 +654,14 @@ _**Section 1: Apex Basic Concepts**_
 4) Creating our integration service class
 5) Testing our Integration service class
 
-**_Section 13: Example SOAP Integration Project_**
+**_Section 14: Example SOAP Integration Project_**
 
 1) Setting up the WSDLs
 2) Testing our connection with SOAP UI
 3) Creating our integration service class
 4) Testing our integration service class
 
-**_Section 14: The Basics of Async Apex_**
+**_Section 15: The Basics of Async Apex_**
 
 1) What is Async Apex?
 2) How to setup a batch class
@@ -654,7 +671,7 @@ _**Section 1: Apex Basic Concepts**_
 6) What are platform Events?
 7) How to setup a platform event
 
-**_Section 15: Async Apex Example Project - Scheduling a Batch Update_**
+**_Section 16: Async Apex Example Project - Scheduling a Batch Update_**
 
 1) Creating our service class to update our records
 2) Creating our batch class to operate on our records
@@ -662,12 +679,12 @@ _**Section 1: Apex Basic Concepts**_
 4) Scheduling options for our scheduled class
 5) Testing our classes
 
-**_Section 16: The Order of Operations in Salesforce_**
+**_Section 17: The Order of Operations in Salesforce_**
 
 1) Understanding How the Order Operations really works in Salesforce
 2) Order of Operations Examples
 
-**_Section 17: The Most Common Salesforce Limits_**
+**_Section 18: The Most Common Salesforce Limits_**
 
 1) What are limits in Salesforce?
 2) SOQL Limits and how to avoid them
@@ -675,7 +692,7 @@ _**Section 1: Apex Basic Concepts**_
 4) CPU Timeout Limits and how to avoid them
 5) Integration Limits and how to avoid them
 
-**_Section 18: Version Control_**   
+**_Section 19: Version Control_**   
 
 1) What is version control   
 2) How to install git and setup local git   
@@ -683,7 +700,7 @@ _**Section 1: Apex Basic Concepts**_
 4) Basic git commands   
 5) Section Notes
 
-**_Section 19: The Basics Of Clean Code_**
+**_Section 20: The Basics Of Clean Code_**
 
 1) Why methods should be small
 2) Why methods should only do one thing
@@ -692,34 +709,120 @@ _**Section 1: Apex Basic Concepts**_
 5) Why separating concerns is important
 6) The SOLID Principles    
 
-**_Section 20: Agentforce for Devs_**
+**_Section 21: Agentforce for Devs_**   
 
-**_Section 21: The Salesforce API’s (the difference between each, when to use them and how)_**   
+1) What is agentforce?
+2) How to setup agentforce for developers vscode extension   
+3) How to setup an agentforce agent   
+4) How to create apex agent actions   
+5) PROJECT: Create an agent that utilizes and apex action to assist in making its decisions
 
-**_Section 22: Advanced SOQL_**   
+**_Section 22: The Major Salesforce API’s (the difference between each, when to use them and how)_**  
+
+1) The REST API   
+2) The SOAP API   
+3) The BULK API   
+4) The Tooling API   
+5) The Metadata API   
+6) The UI API
+7) The Streaming API
+9) The reports and dashboards API   
+10) The Models API   
+11) PROJECT: Use the tooling API to create an apex trigger dynamically 
 
 **_Section 23: Object Oriented Concepts_**   
 
-**_Section 24: Design Patterns_**   
+1) What is object oriented programming?
+2) What is abstraction?
+3) What is encapsulation?
+4) What is inheritance?   
+5) What is polymorphism?
+6) What is composition?  
+6) PROJECT: Use polymorphism to change an objects implementation at runtime     
 
-**_Section 25: Separation of Concerns_**   
+**_Section 24: Separation of Concerns_**
 
-**_Section 26: The Apex Common Library_**
+1) What is separation of concerns?   
+2) How to implement separation of concerns in Apex?  
 
-**_Section 27: Unit Testing and Apex Mocks_**
+**_Section 25: The SOLID Design Principles_**   
 
-**_Section 28: The Salesforce CLI_**   
+1) What are the SOLID Design Principles?  
+2) The Single Responsibility Principle (SRP)
+3) The Open-Closed Principle (OCP)
+4) The Liskov Substitution Principle (LSP)
+5) The Interface Segregation Principle (ISP)
+6) The Dependency Inversion Principle (DIP)   
 
-**_Section 29: Scratch Orgs_**   
+**_Section 26: The Apex Common Library_**   
 
-**_Section 30: Unlocked Packages_**
+1) What is the Apex Common Library  
+2) How to install the Apex Common Library 
+3) How to implement the selector layer with the Apex Common Library   
+4) How to implement the domain layer with the Apex Common Library   
+5) How to implement the service layer with the Apex Common Library   
+6) PROJECT: Use the apex common library to implement an apex class that can change based on who is using it. 
 
-**_Section 31: Setting up a CI/CD Pipeline_**
+**_Section 27: Design Patterns_**  
 
-**_Section 32: Useful Open Source Libraries_**   
+1) What are the Gang of Four’s Design Patterns and why are they important?
+2) Creational Patterns: The Singleton Pattern
+3) Creational Patterns: The Builder Pattern
+4) Creational Patterns: The Factory Pattern
+5) Creational Patterns: The Abstract Factory Pattern
+6) Creational Patterns: The Prototype Pattern
+7) Structural Patterns: The Facade Pattern
+8) Structural Patterns: The Composite Pattern
+9) Structural Patterns: The Adapter Pattern
+10) Structural Patterns: The Bridge Pattern
+11) Structural Patterns: The Decorator Pattern
+12) Structural Patterns: The Flyweight Pattern
+13) Structural Patterns: The Proxy Pattern
+14) Behavioral Patterns: The Observer Pattern
+15) Behavioral Patterns: The Template Method Pattern
+16) Behavioral Patterns: The Strategy Pattern
+17) Behavioral Patterns: The Chain of Responsibility Pattern
+18) Behavioral Patterns: The Command Pattern
+19) Behavioral Patterns: The Interpreter Pattern
+20) Behavioral Patterns: The Iterator Pattern
+21) Behavioral Patterns: The Mediator Pattern
+22) Behavioral Patterns: The Memento Pattern
+23) Behavioral Patterns: The State Pattern
+24) Behavioral Patterns: The Visitor Pattern   
+25) PROJECT: Use a creational, structural, and behavioral pattern to create a clean dynamic apex class
 
-**_Section 33: How to Be an Effective Tech Lead or Tech Arch_**
+**_Section 28: Unit Testing and Apex Mocks_**   
 
+1) What is unit testing?   
+2) How to create a unit test without the Apex Mocks Library
+3) What is the Apex Mocks library?   
+4) How to create a unit test with the Apex Mocks Library   
+5) PROJECT: Create unit tests for our apex common project using the apex mocks library
+
+**_Section 29: The Salesforce CLI_**   
+
+1) What is the Salesforce CLI?   
+  
+
+**_Section 30: Scratch Orgs_**   
+
+1) What are Scratch Orgs?   
+  
+
+**_Section 31: Unlocked Packages_**   
+
+1) What are unlocked packages?
+
+
+**_Section 32: Setting up a CI/CD Pipeline_**
+
+1) What is CI/CD?   
+
+
+**_Section 33: Useful Open Source Libraries_**  
+
+1) What is an open source library?
+ 
 ***   
 
 **<p align="center">Topic 3: The Complete Guide To Lightning Web Components<p>**
