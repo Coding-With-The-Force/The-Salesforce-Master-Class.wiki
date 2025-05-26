@@ -102,9 +102,18 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 4) What are global quick actions
 5) Difference between a global quick action and an object quick action
 6) Section Notes
-7) PROJECT: Create a quick action and a global action and assign both to the page layout.
+7) PROJECT: Create a quick action and a global action and assign both to the page layout.   
 
-**_Section 6: Lightning App Builder_**
+**_Section 6: Formulas, Lookup Filters, Custom Labels, and Validation Rules_**
+
+1) An introduction to formulas in Salesforce   
+2) What are validation rules?   
+3) Creating a validation rule with formulas  
+4) What are lookup field filters?  
+5) What are custom labels?
+4) PROJECT: Create a validation rule on the Account object to prevent the record from being saved without the phone and email fields being filled out
+
+**_Section 7: Lightning App Builder_**
 1) What is the lightning app builder?
 2) The difference between a page layout and a lightning record edit page.
 3) How to create a lightning app builder record page
@@ -117,12 +126,12 @@ Hey everyone! Welcome to the wiki for The Salesforce Master Class on udemy, the 
 10) Section Notes
 11) PROJECT: Create a lightning record page that uses dynamic actions and dynamic forms   
 
-_**Section 7: Apps and Tabs**_   
+_**Section 8: Apps and Tabs**_   
 
 1) What are apps and how to set them up
 2) What are tabs and how to set them up
 
-_**Section 8: Profiles and Permission Sets**_
+_**Section 9: Profiles and Permission Sets**_
 1) What is a profile
 2) How to create and assign a profile
 3) What is a permission set
@@ -137,7 +146,7 @@ _**Section 8: Profiles and Permission Sets**_
 12) Section Notes    
 13) PROJECT: Setup permissions for 2 user personas
 
-_**Section 9: Record Access**_
+_**Section 10: Record Access**_
 1) What is record access
 2) The record access pyramid
 3) What is the OWD and how to use it
@@ -160,7 +169,7 @@ _**Section 9: Record Access**_
 20) Section Notes
 21) PROJECT: Setup record access for two user personas
 
-_**Section 10: List views**_
+_**Section 11: List views**_
 
 1) What are list views
 2) How to grant users access to create them
@@ -171,27 +180,27 @@ _**Section 10: List views**_
 7) Section Notes
 
 
-_**Section 11: Paths**_
+_**Section 12: Paths**_
 
 1) What are paths and when to use them?
 2) How to setup a path
 3) How to add a path to a page layout
 4) Section Notes
 
-_**Section 12: Approval Processes**_   
+_**Section 13: Approval Processes**_   
 
 1) What are approval processes?   
 2) How to setup approval processes
 3) Section Notes
 4) PROJECT: Setup an approval process on the Opportunity object    
 
-**_Section 13: Topics**_    
+**_Section 14: Topics**_    
 
 1) What are Topics
 2) How to setup topics
 3) Section Notes
 
-_**Section 14: Reports and Dashboards**_
+_**Section 15: Reports and Dashboards**_
 
 1) What are reports?
 2) What are report folders?
@@ -201,28 +210,29 @@ _**Section 14: Reports and Dashboards**_
 6) How to clone a report
 7) How to schedule a report
 8) How to export a report
-9) Reporting limitations
-10) What are dashboards
-11) How to make a dashboard folder
-12) How to create a dashboard
-13) How to put a dashboard on a page layout
-14) Dashboard limitations  
-15) Section Notes
-16) PROJECT: Setup a custom report type and setup a scheduled report for users
+9) Reporting limitations   
+10) The power of one formula
+11) What are dashboards
+12) How to make a dashboard folder
+13) How to create a dashboard
+14) How to put a dashboard on a page layout
+15) Dashboard limitations  
+16) Section Notes
+17) PROJECT: Setup a custom report type and setup a scheduled report for users
 
-**_Section 15: Accounts and Contacts_**  
+**_Section 16: Accounts and Contacts_**  
 
-0) What Salesforce licenses can use the account and contact objects
-1) What are Accounts
-2) What is the account hierarchy
-3) What are Account Teams
-4) What are Contacts
-5) What are Account Contact relationships
-6) What are Contact roles
-7) What is the Account Relationship Object?
-8) Section Notes
+1) What Salesforce licenses can use the account and contact objects
+2) What are Accounts
+3) What is the account hierarchy
+4) What are Account Teams
+5) What are Contacts
+6) What are Account Contact relationships
+7) What are Contact roles
+8) What is the Account Relationship Object?
+9) Section Notes
 
-**_Section 16: Chatter_**   
+**_Section 17: Chatter_**   
 1) What is chatter?   
 2) How to setup chatter on Salesforce page layouts   
 3) How to grant users access to chatter   
@@ -230,7 +240,7 @@ _**Section 14: Reports and Dashboards**_
 5) How to provide chatter direct messaging
 6) Section Notes   
 
-**_Section 17: Sales Cloud_**
+**_Section 18: Sales Cloud_**
 
 1) What is Sales Cloud?
 2) What license do you need to use Sales Cloud?
@@ -272,7 +282,7 @@ _**Section 14: Reports and Dashboards**_
 38) Section Notes
 39) PROJECT: Setup a Sales Cloud implementation
 
-**_Section 18: Service Cloud_**
+**_Section 19: Service Cloud_**
 
 1) What is Service Cloud?
 2) What licenses are needed for Service Cloud?
@@ -307,7 +317,7 @@ _**Section 14: Reports and Dashboards**_
 28) Section Notes   
 29) PROJECT: Setup a Service Cloud Implementation
 
-**_Section 19: Experience Cloud_**
+**_Section 20: Experience Cloud_**
 
 1) What is Experience Cloud    
 2) How to create an experience cloud site  
@@ -337,7 +347,7 @@ _**Section 14: Reports and Dashboards**_
 26) Section Notes   
 27) PROJECT: Setup an experience cloud site for help desk inquiries
 
-**_Section 20: Emailing_**
+**_Section 21: Emailing_**
 
 1) Deliverability settings in Salesforce
 2) How to create email templates
@@ -352,7 +362,7 @@ _**Section 14: Reports and Dashboards**_
 11) The email message object  
 12) Section Notes     
 
-**_Section 21: Flows_**  
+**_Section 22: Flows_**  
 
 1) What are flows?
 2) The benefits and drawbacks of flows
@@ -378,13 +388,13 @@ _**Section 14: Reports and Dashboards**_
 22) PROJECT: Create a screen flow for users to create a case in an experience cloud site   
 23) PROJECT: Create a record triggered flow that creates tasks for certain opportunities
 
-**_Section 22: Retired Automation Processes (Workflow & Process Builder)_**    
+**_Section 23: Retired Automation Processes (Workflow & Process Builder)_**    
 
 1) What are workflows and process builders?   
 2) How to create a workflow   
 3) How to create a process builder    
 
-**_Section 23: Deploying Changes to Production from a Sandbox or Scratch Org_**   
+**_Section 24: Deploying Changes to Production from a Sandbox or Scratch Org_**   
 
 1) What does it mean to deploy changes to production?
 2) What are change sets?  
@@ -396,7 +406,7 @@ _**Section 14: Reports and Dashboards**_
 8) How to deploy via the Salesforce CLI   
 9) PROJECT: Setup a scratch org and deploy using the Salesforce CLI
 
-**_Section 23: Omni Studio_**    
+**_Section 25: Omni Studio_**    
 
 1) What is omnistudio?   
 2) How to create a flexcard   
@@ -409,7 +419,7 @@ _**Section 14: Reports and Dashboards**_
 9) PROJECT: Create an omni-script to allow users to input data
 
 
-**_Section 24: User Authentication and Single Sign-On Setup_**    
+**_Section 26: User Authentication and Single Sign-On Setup_**    
 
 1) What is Single Sign-On
 2) What is two factor authentication   
@@ -418,7 +428,7 @@ _**Section 14: Reports and Dashboards**_
 5) How to add sso authentication to experience cloud sites 
 5) PROJECT: Setup Ping Federate with Salesforce
 
-**_Section 25: Org Security Settings_**   
+**_Section 27: Org Security Settings_**   
 
 1) Session Settings 
 2) Session Management
@@ -431,24 +441,24 @@ _**Section 14: Reports and Dashboards**_
 9) Field PII Settings
 10) Field Audit Trail
 
-**_Section 26: Creating Translations for Users_**   
+**_Section 28: Creating Translations for Users_**   
 
 1) What is the Translation Workbench?
 2) How to use the translation workbench   
 3) What are Experience Cloud Site Translations   
 4) How to setup Experience Cloud Site Translations
 
-**_Section 27: Managing Duplicates_**   
+**_Section 29: Managing Duplicates_**   
 
 1) How to setup Matching Rules   
 2) How to setup Duplicate Rules   
 
-**_Section 28: Managing Salesforce Releases_**
+**_Section 30: Managing Salesforce Releases_**
 
 1) Salesforce Release Updates (in setup)   
 2) Salesforce Release Notes
 
-**_Section 29: Mass Updating Data In Salesforce_**
+**_Section 31: Mass Updating Data In Salesforce_**
 
 1) Mass Delete Functionality in Setup   
 2) Mass Transfer Functionality in Setup   
@@ -457,24 +467,24 @@ _**Section 14: Reports and Dashboards**_
 5) The Data Wizard   
 6) The Data Loader    
 
-**_Section 30: Salesforce Offline Access_**   
+**_Section 32: Salesforce Offline Access_**   
 
 1) What is Briefcase Builder   
 2) How to setup a Briefcase
 
-**_Section 31: Salesforce Mobile App_**
+**_Section 33: Salesforce Mobile App_**
 
 1) How to install the mobile app   
 2) How to setup the mobile app for your users    
 3) The Mobile Apps Offline Features
 
-**_Section 32: Managed Packages & The AppExchange_**
+**_Section 34: Managed Packages & The AppExchange_**
 
 1) What is a Managed Package?
 2) What is the AppExchange?
 3) How to install a managed package from the appexchange   
 
-**_Section 33: Data Cloud and Agentforce for Admins_**   
+**_Section 35: Data Cloud and Agentforce for Admins_**   
 
 1) What is Data Cloud? 
 2) The basics of data cloud 
@@ -618,21 +628,31 @@ _**Section 1: Apex Basic Concepts**_
 9) Refactoring our Simple Test Class with our new Knowledge
 10) What is an Integration test?
 11) What is a Unit Test?
-12) When to use a Unit Test and an Integration Test
+12) When to use a Unit Test and an Integration Test   
 
-**_Section 10: Building a Mapping Application_**
+**_Section 10: Static Resources, Custom Metadata, Custom Settings, and Labels_**   
+
+1) What are static resources?
+2) What is custom metadata?   
+3) What are custom settings?   
+4) What are custom labels?  
+5) PROJECT: Create dynamic code that can change based custom metadata and a custom setting
+
+**_Section 11: Building a Mapping Application_**
 
 1) Creating Service Classes for our Mapping Application
 2) Creating a Controller for our Mapping Application
 3) How to Display and Run the Mapping Application in the Org
 4) Creating test classes for our mapping application   
 
-**_Section 11: Creating Apex for Flows_**
+**_Section 12: Creating Apex for Flows_**
 
 1) How to create an invocable action
-2) PROJECT: Create an invocable action that can be used in a flow
+2) PROJECT: Create an invocable action that can be used in a flow   
 
-**_Section 12: The Basics of Integrations in Apex_**
+**__**
+
+**_Section 13: The Basics of Integrations in Apex_**
 
 1) What is an Integration?
 2) What is REST?
@@ -646,7 +666,7 @@ _**Section 1: Apex Basic Concepts**_
 10) SOAP Integration Example
 11) Creating Test Classes for Integrations
 
-**_Section 13: Example REST Integration Project - Connecting Salesforce to GitHub_**
+**_Section 14: Example REST Integration Project - Connecting Salesforce to GitHub_**
 
 1) Setting up our named credential
 2) Testing our connection with postman
@@ -654,14 +674,14 @@ _**Section 1: Apex Basic Concepts**_
 4) Creating our integration service class
 5) Testing our Integration service class
 
-**_Section 14: Example SOAP Integration Project_**
+**_Section 15: Example SOAP Integration Project_**
 
 1) Setting up the WSDLs
 2) Testing our connection with SOAP UI
 3) Creating our integration service class
 4) Testing our integration service class
 
-**_Section 15: The Basics of Async Apex_**
+**_Section 16: The Basics of Async Apex_**
 
 1) What is Async Apex?
 2) How to setup a batch class
@@ -671,7 +691,7 @@ _**Section 1: Apex Basic Concepts**_
 6) What are platform Events?
 7) How to setup a platform event
 
-**_Section 16: Async Apex Example Project - Scheduling a Batch Update_**
+**_Section 17: Async Apex Example Project - Scheduling a Batch Update_**
 
 1) Creating our service class to update our records
 2) Creating our batch class to operate on our records
@@ -679,12 +699,12 @@ _**Section 1: Apex Basic Concepts**_
 4) Scheduling options for our scheduled class
 5) Testing our classes
 
-**_Section 17: The Order of Operations in Salesforce_**
+**_Section 18: The Order of Operations in Salesforce_**
 
 1) Understanding How the Order Operations really works in Salesforce
 2) Order of Operations Examples
 
-**_Section 18: The Most Common Salesforce Limits_**
+**_Section 19: The Most Common Salesforce Limits_**
 
 1) What are limits in Salesforce?
 2) SOQL Limits and how to avoid them
@@ -692,7 +712,7 @@ _**Section 1: Apex Basic Concepts**_
 4) CPU Timeout Limits and how to avoid them
 5) Integration Limits and how to avoid them
 
-**_Section 19: Version Control_**   
+**_Section 20: Version Control_**   
 
 1) What is version control   
 2) How to install git and setup local git   
@@ -700,7 +720,7 @@ _**Section 1: Apex Basic Concepts**_
 4) Basic git commands   
 5) Section Notes
 
-**_Section 20: The Basics Of Clean Code_**
+**_Section 21: The Basics Of Clean Code_**
 
 1) Why methods should be small
 2) Why methods should only do one thing
@@ -708,7 +728,7 @@ _**Section 1: Apex Basic Concepts**_
 4) When and why you should leave comments
 5) How to setup and use PMD   
 
-**_Section 21: Agentforce for Devs_**   
+**_Section 22: Agentforce for Devs_**   
 
 1) What is agentforce?
 2) How to setup agentforce for developers vscode extension   
@@ -716,7 +736,7 @@ _**Section 1: Apex Basic Concepts**_
 4) How to create apex agent actions   
 5) PROJECT: Create an agent that utilizes and apex action to assist in making its decisions
 
-**_Section 22: The Major Salesforce API’s (the difference between each, when to use them and how)_**  
+**_Section 23: The Major Salesforce API’s (the difference between each, when to use them and how)_**  
 
 1) The REST API   
 2) The SOAP API   
@@ -729,7 +749,7 @@ _**Section 1: Apex Basic Concepts**_
 10) The Models API   
 11) PROJECT: Use the tooling API to create an apex trigger dynamically 
 
-**_Section 23: Object Oriented Concepts_**   
+**_Section 24: Object Oriented Concepts_**   
 
 1) What is object oriented programming?
 2) What is abstraction?
@@ -739,12 +759,12 @@ _**Section 1: Apex Basic Concepts**_
 6) What is composition?  
 6) PROJECT: Use polymorphism to change an objects implementation at runtime     
 
-**_Section 24: Separation of Concerns_**
+**_Section 25: Separation of Concerns_**
 
 1) What is separation of concerns?   
 2) How to implement separation of concerns in Apex?  
 
-**_Section 25: The SOLID Design Principles_**   
+**_Section 26: The SOLID Design Principles_**   
 
 1) What are the SOLID Design Principles?  
 2) The Single Responsibility Principle (SRP)
@@ -753,7 +773,7 @@ _**Section 1: Apex Basic Concepts**_
 5) The Interface Segregation Principle (ISP)
 6) The Dependency Inversion Principle (DIP)   
 
-**_Section 26: The Apex Common Library_**   
+**_Section 27: The Apex Common Library_**   
 
 1) What is the Apex Common Library  
 2) How to install the Apex Common Library 
@@ -762,7 +782,7 @@ _**Section 1: Apex Basic Concepts**_
 5) How to implement the service layer with the Apex Common Library   
 6) PROJECT: Use the apex common library to implement an apex class that can change based on who is using it. 
 
-**_Section 27: Design Patterns_**  
+**_Section 28: Design Patterns_**  
 
 1) What are the Gang of Four’s Design Patterns and why are they important?
 2) Creational Patterns: The Singleton Pattern
@@ -790,7 +810,7 @@ _**Section 1: Apex Basic Concepts**_
 24) Behavioral Patterns: The Visitor Pattern   
 25) PROJECT: Use a creational, structural, and behavioral pattern to create a clean dynamic apex class
 
-**_Section 28: Unit Testing and Apex Mocks_**   
+**_Section 29: Unit Testing and Apex Mocks_**   
 
 1) What is unit testing and when to use it?   
 2) How to create a unit test without the Apex Mocks Library
@@ -798,7 +818,7 @@ _**Section 1: Apex Basic Concepts**_
 4) How to create a unit test with the Apex Mocks Library   
 5) PROJECT: Create unit tests for our apex common project using the apex mocks library
 
-**_Section 29: The Salesforce CLI_**   
+**_Section 30: The Salesforce CLI_**   
 
 1) What is the Salesforce CLI?  
 2) How to deploy using the Salesforce CLI   
@@ -807,21 +827,21 @@ _**Section 1: Apex Basic Concepts**_
 5) Other useful Salesforce CLI commands      
 6) Most useful Salesforce CLI plugins   
 
-**_Section 30: Scratch Orgs_**   
+**_Section 31: Scratch Orgs_**   
 
 1) What are Scratch Orgs?  
 2) How to create a scratch org from an org shape     
 3) How to create a scratch org from a github repo   
 4) How to create a scratch org with unlocked packages    
 
-**_Section 31: Unlocked Packages_**   
+**_Section 32: Unlocked Packages_**   
 
 1) What are unlocked packages?
 2) How to create an unlocked package   
 3) How to update an unlocked package
 4) PROJECT: Use the Salesforce CLI to create an unlocked package and deploy it to a scratch org
 
-**_Section 32: Setting up a CI/CD Pipeline_**
+**_Section 33: Setting up a CI/CD Pipeline_**
 
 1) What is CI/CD?
 2) Important things to include in a CI/CD pipeline
@@ -831,7 +851,7 @@ _**Section 1: Apex Basic Concepts**_
 6) How to setup a custom CI/CD pipeline using github actions  
 7) PROJECT: Setup a CI/CD pipeline to generate a scratch org and deploy your unlocked packages to it  
 
-**_Section 33: Useful Open Source Libraries_**  
+**_Section 34: Useful Open Source Libraries_**  
 
 1) What is an open source library? 
 2) The Apex Common and Apex Mocks Libraries
@@ -850,64 +870,195 @@ _**Section 1: Apex Basic Concepts**_
 **_Section 1: The Basics of LWC's_** 
   
 1) What are LWC’s?    
-2) When to use LWC vs Aura    
-3) The difference between front and backend code   
-4) What is the DOM?   
-5) What is the Light DOM, Shadow DOM, and Synthetic Shadow DOM?   
-6) What is Lightning Locker Service and Lightning Web Security?   
-7) What is HTML?   
-8) The Basics of HTML for LWC’s   
-9) What is CSS?   
-10) The Basics of CSS for LWC’s   
-11) What is JavaScript?   
-12) The Basics of JS for LWC’s (variables, properties, methods, classes, imports, async, etc)   
-13) What is XML?   
-14) The Basics of XML for LWC’s   
-15) Prepping your dev org to develop LWC’s   
-16) How to Create an LWC   
+2) When to use LWC vs Aura 
+3) When to build an LWC instead of using OOTB tools   
+4) The difference between front and backend code
+5) Prepping your org to develop LWC’s (my domain, lightning debugger, sessions cache settings)
+6) How to Create an LWC 
+7) How to place your LWC on a page in Salesforce   
 
-**_Section 2: Lifestyle Hooks_**   
-1) LWC Lifecycle Hooks   
-2) The @api Decorator   
-3) The @wire Decorator   
-4) The @track Decorator   
+**_Section 2: An Introduction to the DOM_**
 
-**_Section 3: Data Binding, Templates, and Composition_**   
-1) LWC Data Binding   
-2) Getters and Setters   
-3) LWC Templates   
+1) What is the DOM?   
+2) What is the Light DOM, Shadow DOM, and Synthetic Shadow DOM?   
+3) What is Lightning Locker Service and Lightning Web Security?  
+
+**_Section 3: An introduction to HTML for LWC's_**
+    
+1) What is HTML?   
+2) The Basics of HTML for LWC’s   
+3) How to debug HTML in the browser console 
+4) Section Notes: HTML Element Cheat Sheet   
+
+**_Section 4: An Introduction to CSS for LWC's_**
+  
+1) What is CSS?   
+2) The Basics of CSS for LWC’s  
+3) How to debug CSS in the browser console
+4) Section Notes: CSS Cheat sheet   
+   
+**_Section 5: An Introduction to JavaScript for LWC's_**
+
+1) What is JavaScript?
+1) How to create classes in JavaScript   
+2) How to create variables in JavaScript   
+3) JavaScript Data Types   
+4) How to create objects using JSON   
+5) How to create methods in JavaScript   
+6) How to call methods in JavaScript   
+7) What is the "this" keyword in JavaScript   
+8) How to interact with the DOM in JS   
+9) How to create DOM elements in JS   
+10) What are collections?   
+11) Working with arrays in JS   
+12) Working with maps in JS   
+13) How to loop through collection in JS   
+14) Using Collections with Switch Statements in JS   
+15) What are operators in JS   
+16) What are conditional statements in JS   
+17) How to create modules in JS   
+18) How to import modules in JS   
+19) Asynchronous vs Synchronous Operations in JS   
+20) How to execute async code in JS   
+21) Promises in JS   
+22) Destructuring in JS   
+23) The Spread Operator   
+24) Exception handling in JS   
+25) Event types and event handlers   
+26) Event propogation   
+27) How to debug JS in the browser console   
+28) Section Notes   
+29) PROJECT: Create an LWC that loops through data in a JSON object and outputs it in the browser console
+
+**_Section 6: An Introduction to XML for LWC's_**   
+
+1) What is XML?   
+2) The Basics of XML for LWC’s 
+3) Section Notes: XML for LWC's Cheat Sheet     
+
+**_Section 7: LWC Lifestyle Hooks and Decorators_**   
+1) What are Lifecycle Hooks?
+2) An overview of all LWC lifecycle hooks   
+3) What are decorators?
+4) The @api Decorator   
+5) The @wire Decorator   
+6) The @track Decorator  
+7) PROJECT: Create an LWC that uses all three decorators and the connectedCallback lifecycle hook  
+
+**_Section 8: Data Binding, Templates, Slotting, and Composition_**   
+1) What are templates? 
+2) What is Data Binding?   
+2) Getters and Setters      
 4) LWC Dynamic Template Rendering (lwc:if, etc)   
-5) LWC Template for:each    
-6) LWC Composition   
+5) LWC Template for:each  
+6) Swapping templates using the render method  
+7) What is LWC Composition?   
+8) The lwc:spread property   
+9) What are slots and how to use them
+10) The slot change event   
+11) Section Notes
+12) PROJECT: Create an LWC that utilizes data binding, dynamic template rendering, and composition      
 
-**_Section 4: Events_**   
-1) Events in JavaScript   
+**_Section 9: Events_**   
+1) Events in LWC's   
 2) Communicating from child to parent   
 3) Communicating from parent to child   
 4) Communicating across components via the Lightning Message Service   
+5) Communicating to your LWC via platform events and the empAPI
 
-36. The LWC Spread property
+**_Section 10: The Lightning Web Component Library_**   
+
+1) What is the LWC Library?   
+2) Using LWC library components vs building your own   
+3) Extending an LWC library blueprint (extending data tables)  
+3) Section Notes: The LWC Library cheat sheet
+4) PROJECT: Create a data entry form component using only the LWC library components   
+
+**_Section 11: How to style your LWC_**   
+
+1) What is the Salesforce Lightning Design System (SLDS)   
+2) What are SLDS custom variables and global styling hooks?
+3) How to use SLDS in your LWC 
+4) How to create a CSS file for your LWC   
+5) How create a reusable CSS file for your LWC's   
+6) Using a static resource for your LWC's CSS   
+7) PROJECT: Update your section 5 LWC to use SLDS classes and styling hooks   
+
+**_Section 12: How to use the Lightning Data Service (LDS)_**   
+
+1) What is the Lightning Data Service?   
+2) How to retrieve Salesforce records using LDS   
+3) The Lightning Record View Form  
+4) The Lightning Record Edit Form   
+5) The Lightning Record Form Component   
+6) How to intercept and customize the lightning record forms server submission   
+7) An introduction to the uiAPI in LWC's   
+8) Create records using the uiAPI (uiRecordAPI)  
+9) Update records using the uiAPI (uiRecordAPI)  
+10) Delete Records using the uiAPI (uiRecordAPI)   
+11) Get nav menu items using the uiAPI (uiAppsAPI)  
+12) Get list view info using the uiAPI (uiListAPI)   
+13) Get object information using the uiAPI (uiObjectAPI)   
+14) Get picklist information using the uiAPI (uiObjectAPI)   
+15) Get related list information using the uiAPI (uiRelatedListAPI)    
+
+**_Section 13: Retrieving Data from Apex in LWC's_**   
+
+1) How to call Apex Class Methods Imperatively from an LWC
+2) How to call Apex Class Methods via wire service from an LWC   
+3) How to use the refreshApex method
+4) How to create Salesforce objects in JSON and send them to apex via your LWC 
+5) JS exception handling for Apex calls  
+6) Section Notes   
+
+**_Section 14: LWC Exception Handling_**   
+
+
+**_Section 15: Debugging LWC's_**   
+
+
+**_Section 16: Targeting your LWC's (How to place them on pages in SF)_**   
+
+
+**_Section 17: The LWC Navigation Service_**   
+
+
+**_Section 18: Building LWC's for Quick Actions and Global Actions_**   
+
+
+**_Section 19: Building LWC's for Flows_**   
+
+
+**_Section 20: Building LWC's for Experience Cloud Sites_**   
+
+
+**_Section 21: Building your own Salesforce Portfolio Experience Cloud Site_**   
+
+
+**_Section 22: Utilizing Caching in your LWC's_**   
+
+
+**_Section 23: Building Mobile Ready LWC's_**   
+
+
+**_Section 24: LWC Jest Testing (How to unit test your LWC's)_**   
+
+
+
+
+
+
 37. JS Bubbling in LWC’s
-38. How to Place an LWC on a Page
 39. Project: Creating an Image Slider with an LWC
-40. Slotting and The SlotChange Event
-41. Using the Render Method to change your HTML templates
 42. Reflecting Properties to Attributes
 43. Understanding Asynchronous Options in JS
 44. Using Third Party JS  & CSS Libraries
 45. How to import static resources and Labels
 46. How to call Apex Class Methods Imperatively from an LWC
 47. How to call Apex Class Methods via wire service from an LWC
-48. The Lightning Data Service
 49. The RefreshView API
 50. Project: Creating a map to display accounts
 51. Reusable JS Modules for LWC’s
-52. Reusable CSS for LWC’s
-53. Using the Lightning Message Service to communicate between components
-54. The Lightning Nav Service
-55. Lightning Record Edit Form and Lightning Record View forms
-56. Lightning Data Tables
-57. Creating Custom Functionality for Data Tables
 58. Project: Creating an LWC Quick Action to Clone a Record
 59. How to embed an LWC in an Aura Comp and Communicate between them
 60. How to embed an LWC in a VF Page and communicate between them
