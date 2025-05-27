@@ -1143,6 +1143,8 @@ _**Section 1: Apex Basic Concepts**_
 
 **<p align="center">Topic 4: The Complete Guide To Salesforce Architecture<p>**   
 
+***
+
 **_Section 1: An Introduction to Salesforce Architecture_**   
 
 1) What is a Salesforce Architect   
