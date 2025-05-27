@@ -164,11 +164,12 @@ _**Section 10: Record Access**_
 14) What are sharing sets
 15) How to create sharing sets
 16) What are Sharing Groups?
-17) How to create sharing groups
-18) The many other ways to grant users record access
-19) How to view what users have access to a record and why   
-20) Section Notes
-21) PROJECT: Setup record access for two user personas
+17) How to create sharing groups   
+18) The many other ways to grant users record access   
+19) Restriction Rules   
+20) How to view what users have access to a record and why   
+21) Section Notes
+22) PROJECT: Setup record access for two user personas
 
 **_Section 11: Delegated Admins_**
 
@@ -1065,8 +1066,13 @@ _**Section 1: Apex Basic Concepts**_
 3) An overview of the pageReference types and how to navigate to them   
 4) Section Notes
 
+**_Section 18: LWC Modules and JavaScript Static Resources_**
 
-**_Section 18: Building LWC's for Quick Actions and Global Actions_**  
+1) How to create a reusable LWC Module   
+2) How to create a JS static resource and import it to an LWC   
+3) Section Notes   
+
+**_Section 19: Building LWC's for Quick Actions and Global Actions_**  
 
 1) What are quick actions and global actions   
 2) How to create an LWC for a quick action   
@@ -1074,8 +1080,7 @@ _**Section 1: Apex Basic Concepts**_
 4) Section Notes
 5) PROJECT: Create a reusable LWC global action that allows you to auto create a case from a record   
 
-
-**_Section 19: LWC's and Flows_**   
+**_Section 20: LWC's and Flows_**   
 
 1) How to create an LWC for a screen flow   
 2) How to incorporate a screen flow into your LWC
@@ -1084,7 +1089,7 @@ _**Section 1: Apex Basic Concepts**_
 5) PROJECT: Create a multi-screen screen flow that uses a reusable dynamic LWC in both screens     
 
 
-**_Section 20: Utilizing Caching and Cookies in your LWC's_** 
+**_Section 21: Utilizing Caching and Cookies in your LWC's_** 
 
 1) What is caching and why bother with it?  
 2) How to use the browser cache in your LWC   
@@ -1092,7 +1097,7 @@ _**Section 1: Apex Basic Concepts**_
 4) How to use the platform cache in your LWC 
 5) Section Notes
 
-**_Section 21: Building Mobile Ready LWC's_**    
+**_Section 22: Building Mobile Ready LWC's_**    
 
 1) What does it mean to be mobile ready?   
 2) How to design your components to work on mobile   
@@ -1100,7 +1105,7 @@ _**Section 1: Apex Basic Concepts**_
 4) How to leverage dynamic template rendering for mobile 
 5) Section notes   
 
-**_Section 22: LWC Jest Testing (How to unit test your LWC's)_**  
+**_Section 23: LWC Jest Testing (How to unit test your LWC's)_**  
 
 1) What is JEST Testing and why is it important?  
 2) How to setup your machine and SF project to run jest tests
@@ -1116,7 +1121,7 @@ _**Section 1: Apex Basic Concepts**_
 12) How to incorporate jest tests into your CI/CD pipeline   
 13) Section Notes   
 
-**_Section 23: The many useful API's for LWC's_**   
+**_Section 24: The many useful API's for LWC's_**   
 
 1) The Refresh View API   
 2) The GraphQL API
@@ -1129,64 +1134,180 @@ _**Section 1: Apex Basic Concepts**_
 9) AppReviewService API
 10) Section Notes: The LWC API Cheat Sheet
 
-**_Section 24: Building your own Salesforce Portfolio Experience Cloud Site_**    
+**_Section 25: Building your own Salesforce Portfolio Experience Cloud Site_**    
 
 1) PROJECT: Build your own Salesforce Portfolio Experience Cloud site
-
-
-
-
-37. JS Bubbling in LWC’s
-39. Project: Creating an Image Slider with an LWC
-42. Reflecting Properties to Attributes
-43. Understanding Asynchronous Options in JS
-44. Using Third Party JS  & CSS Libraries
-45. How to import static resources and Labels
-46. How to call Apex Class Methods Imperatively from an LWC
-47. How to call Apex Class Methods via wire service from an LWC
-49. The RefreshView API
-50. Project: Creating a map to display accounts
-51. Reusable JS Modules for LWC’s
-58. Project: Creating an LWC Quick Action to Clone a Record
-59. How to embed an LWC in an Aura Comp and Communicate between them
-60. How to embed an LWC in a VF Page and communicate between them
-61. Integrations in JS
-62. Exposing LWC Properties to Admins via XML
-63. Creating an LWC for Flows
-64. Leveraging the cache to improve LWC speed
-65. Creating Mobile Ready Components
-66. Debugging LWC’s
-67. LWC Security
-68. LWC Best Practices
-69. Project: Building a Portfolio Site using LWC’s in Experience Cloud
-70. GraphQL API
-71. FileDownload API
-72. Location Services API
-73. Barcode Scanner API
-74. Document Scanner API
-75. NFC Service API
-76. Biometric service API
-77. AppReviewService API
 
     
 ***   
 
 **<p align="center">Topic 4: The Complete Guide To Salesforce Architecture<p>**   
 
-**_Section 1: The Basics of Salesforce Architecture_**   
+**_Section 1: An Introduction to Salesforce Architecture_**   
 
 1) What is a Salesforce Architect   
 2) The differences between an architect and a developer   
-3) The different types of architects   
+3) The different types of architects  
+4) Useful resources for Salesforce Architects   
 
+**_Section 2: The Basics of Diagramming_**   
 
-***
+1) What is diagramming and why do we do it?  
+2) My suggested diagramming tool 
+3) The system architecture diagram   
+4) The entity relationship diagram (ERD)   
+5) Sequence Diagrams
+6) Activity Diagrams   
+7) Use Case Diagrams   
+8) Class Diagrams
+9) Environment Diagrams 
+10) Actors and Licenses Diagram   
+11) Role Hierarchy Diagram      
+12) Section Notes   
+13) PROJECT: Create a system diagram based on a clients needs   
 
-***   
+**_Section 3: The Basics of Communication_**   
 
-**<p align="center">Topic 5: Preparing for the CTA Exam<p>**
+1) Why communication is extremely important for architects   
+2) How to communicate with stakeholders   
+3) How to ask questions to get the best end results   
+4) How to effectively set realistic expectations  
+5) How to establish trust with your stakeholders   
+6) Section Notes   
 
-***
+**_Section 4: How to Effectively Build, Lead and Train a Team of Devs_**   
+
+1) How to find the right devs for your teams
+2) The only correct way to lead a team    
+3) How to train a team   
+4) Why you are there to serve your team, not be their boss  
+5) Section Notes    
+
+**_Section 5: How to Accurately Estimate Project Work_**   
+
+1) What Project Work Estimation?   
+2) The many roles on a team you can't forget about   
+3) How to guard yourself against unrealistic expectations 
+4) Why you estimate the lowest cost OOTB option, and not the ideal end result  
+5) Why you estimate to the median talent, not your own skills   
+6) Solving work from broken and scattered requirements  
+7) PROJECT: Take an example CTA scenario, solve it, and estimate the staff it would take to build it in 6 months   
+
+**_Section 6: Determining your Salesforce Org Strategy_**   
+
+1) How to choose between a single Salesforce org and multiple orgs   
+2) Section Notes   
+
+**_Section 7: Custom vs Out of the Box_**    
+
+1) How to determine when to go custom and when to stay OOTB   
+2) Section Notes
+
+**_Section 7: Authentication Flows, Integration Patterns, and ESB's_**   
+
+1) What are Authentication Flows   
+2) The different types of authentication flows and when to use them   
+3) What are integration patterns   
+4) The different types of integration patterns and when to use them  
+5) What is an ESB and when to utilize one   
+6) What is TLS and mTLS?   
+7) How to choose between Platform Events and Change Data Capture
+6) Section Notes   
+
+**_Section 8: Choosing a Mobile Strategy for your Salesforce Org_**   
+
+1) The different types of mobile options and when to pick each   
+2) Section Notes   
+
+**_Section 9: Salesforce Org Governance_**   
+
+1) What is governance?   
+2) How and when to staff a COE   
+3) Section Notes  
+
+**_Section 10: Gigantic Data Loads_**   
+
+1) Tools to use for large data loads into Salesforce   
+2) Considerations for large data loads (deduplication, cleanup, etc)   
+3) How to prevent data skew in large record loads  
+4) Necessary environments for safely testing large data loads     
+5) Section Notes   
+
+**_Section 10: Complex Reporting_**   
+
+1) How to decide between Salesforce Reports, CRM Analytics, and Tableau   
+2) Section Notes   
+
+**_Section 11: The Basics of Networking_**  
+
+1) Why is networking knowledge important?
+2) What is a LAN and a WAN   
+3) What is an IP Address   
+4) What is a subnet   
+5) What is a firewall  
+6) What is a DMZ   
+7) What is a forward proxy   
+8) What is a reverse proxy   
+
+**_Section 12: Salesforce Security_**   
+
+1) What is implicit sharing?   
+2) Master-Detail sharing considerations   
+3) Roles vs Territories   
+4) Team Sharing   
+5) Avoiding Account Skew   
+6) Avoiding Ownership Skew  
+7) Avoiding Lookup Skew   
+8) Designing Guest User Security   
+9) Designing Integration user security  
+10) Important Pricebook, Product & PBE Sharing Information   
+11) Sharing limitations with all other standard objects  
+
+**_Section 13: Data Storage in Salesforce_**   
+
+1) How to calculate current and future data storage based on records in your system   
+2) Unique objects that don't count toward storage   
+3) Section Notes  
+
+**_Section 14: Standard Object Oddities to Remember_**   
+
+1) Standard Objects Where Quick Actions are Not Available
+2) Standard Objects that can have Queue's Own Them    
+3) Standard Objects that can't have their Object CRUD updated in Profiles or Perm Sets   
+4) Standard Objects that can't be used in a Lookup Relationship Field
+5) Standard Objects that can use Dynamic Forms
+
+**_Section 15: How to make impossible decisions_**   
+
+1) How to make a decision when there are many to choose from   
+2) Section Notes   
+
+**_Section 16: Preparing for the CTA Exam_**   
+
+1) What does the CTA Exam consist of?   
+2) Tips on how to stay under the 3 hour mark  
+3) Tips on how to study/prep for the exam  
+4) My suggested approach to taking the exam  
+5) Tips for presenting and answering judge questions 
+6) Why your nerves are likely the only thing standing between you and a passing grade
+7) List and links to all public CTA scenarios in order of value   
+
+**_Section 17: Live CTA Scenario Solves_**   
+
+1) Solving Mega Print
+2) Mega Print Q&A   
+3) Solving Greenhouse Recylcing Corporation (GRC)
+4) GRC Q&A
+5) Section Notes
+
+**_Section 18: Additional CTA Prep_**
+
+1) The best additional CTA Prep Resources
+2) Additional areas to study not covered in this course   
+   
+
+  
+
 
 
 
